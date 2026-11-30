@@ -1,158 +1,158 @@
 # Remote jobs — Netherlands
 
 **Query:** `remote` · **Location:** `Nederland`
-**Updated:** 2026-11-27T17:28:39.504Z · **Jobs:** 25
+**Updated:** 2026-11-30T20:16:19.543Z · **Jobs:** 25
 
 **Indeed (live search):** https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date
 
-**Sources:** jobicy:25, remoteok:25, remotive:15, indeed:search-link-only (no scrape key)
+**Sources:** jobicy:25, remoteok:25, remotive:13, indeed:search-link-only (no scrape key)
 
-## 1. Brazilian Subject Matter Expert in Literature and Linguistics
+## 1. General Manager, New Business Unit
+- **Company:** Toptal
+- **Location:** Canada,  Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/165080-general-manager-new-business-unit
+
+## 2. Golang Software Engineer, Commercial Systems
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/157772-golang-software-engineer-commercial-systems
+
+## 3. General Counsel
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/157768-general-counsel-2
+
+## 4. AI Trainers Network - Bosnian
 - **Company:** Welo Global
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164569-brazilian-subject-matter-expert-in-literature-and-linguistics
+- **URL:** https://jobicy.com/jobs/157933-ai-trainers-network-bosnian
 
-## 2. Senior Clinical Product Lead | 100% Remote within Europe
-- **Company:** Docplanner
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164498-senior-clinical-product-lead-100-remote-within-europe-2
-
-## 3. Platform Engineer - Database
-- **Company:** Supabase
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164472-platform-engineer-database
-
-## 4. Executive Search Lead - Technology
-- **Company:** Canonical
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/157409-executive-search-lead-technology
-
-## 5. Engineering Manager - Ubuntu Core
-- **Company:** Canonical
-- **Location:** EMEA,  LATAM,  Canada,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/157405-engineering-manager-ubuntu-core
-
-## 6. Staff Platform Security Engineer (Security)
-- **Company:** Phantom
-- **Location:** Canada,  Europe,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/154078-staff-platform-security-engineer-security
-
-## 7. Staff Engineer, Full Stack (Trust, Safety & Risk)
-- **Company:** Phantom
-- **Location:** EMEA,  LATAM,  Canada,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/154084-staff-engineer-full-stack-trust-safety-risk
-
-## 8. Database Support Engineer (EMEA)
-- **Company:** Supabase
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/154079-database-support-engineer-emea
-
-## 9. Enterprise Account Executive - DACH
-- **Company:** Ashby
-- **Location:** Austria,  Belgium,  Czechia,  France,  Germany,  Hungary,  Ireland,  Netherlands,  Poland,  Spain,  UK
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/151627-enterprise-account-executive-dach
-
-## 10. Account Executive
+## 5. Senior Design Engineer
 - **Company:** Enode
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/151443-account-executive-11
+- **URL:** https://jobicy.com/jobs/157958-senior-design-engineer
 
-## 11. Personal Assistant
-- **Company:** Ruby Labs
+## 6. AI Trainers Network - Cebuano
+- **Company:** Welo Global
+- **Location:** Europe,  Philippines
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/157953-ai-trainers-network-cebuano
+
+## 7. AI Trainers Network - Belarusian
+- **Company:** Welo Global
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164447-personal-assistant
+- **URL:** https://jobicy.com/jobs/157929-ai-trainers-network-belarusian
 
-## 12. Cobalt Core Pentester
-- **Company:** Cobalt
-- **Location:** APAC,  EMEA,  LATAM,  Canada
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164416-cobalt-core-pentester-2
-
-## 13. Staff Software Engineer - Revenue Intelligence
-- **Company:** Cloudbeds
+## 8. Senior Site Reliability Engineer | SRE (Remote, EU/CET)
+- **Company:** Maze
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164407-staff-software-engineer-revenue-intelligence
+- **URL:** https://jobicy.com/jobs/154141-senior-site-reliability-engineer-sre-remote-eu-cet
 
-## 14. Dutch speaking Support Specialist
-- **Company:** Lightspeed Commerce
-- **Location:** Belgium,  Germany,  Netherlands,  UK
+## 9. Senior Software Engineer - (Home Energy)
+- **Company:** Enode
+- **Location:** Europe,  Norway
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164384-dutch-speaking-support-specialist
+- **URL:** https://jobicy.com/jobs/149734-senior-software-engineer-home-energy
 
-## 15. Senior Product Manager, Fulfilment
-- **Company:** Nivoda
-- **Location:** Netherlands,  UK,  USA
+## 10. Senior Software Engineer, Product Engineering, EU
+- **Company:** Ashby
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164383-senior-product-manager-fulfilment
+- **URL:** https://jobicy.com/jobs/142468-senior-software-engineer-product-engineering-eu
 
-## 16. Warehouse Executive (Netherlands) - Entry Level/No Experience Required
-- **Company:** Nivoda
+## 11. Staff Software Engineer, Product Engineering, EU
+- **Company:** Ashby
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/142467-staff-software-engineer-product-engineering-eu
+
+## 12. Head of GTM, Research Services | AI-Native Research (Remote US/EU)
+- **Company:** Maze
+- **Location:** Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/154138-head-of-gtm-research-services-ai-native-research-remote-us-eu
+
+## 13. WO-psycholoog
+- **Company:** BetterHelp
 - **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/164378-warehouse-executive-netherlands-entry-level-no-experience-required
+- **URL:** https://jobicy.com/jobs/154136-wo-psycholoog
 
-## 17. Sr. Customer Success Manager - EMEA
-- **Company:** Chili Piper
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/157224-sr-customer-success-manager-emea
-
-## 18. Major Account Executive Netherlands
-- **Company:** GitLab
+## 14. Enterprise Account Executive - Benelux
+- **Company:** Chainguard
 - **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/157215-major-account-executive-netherlands
+- **URL:** https://jobicy.com/jobs/151936-enterprise-account-executive-benelux
 
-## 19. Product Expert
-- **Company:** RevenueCat
-- **Location:** EMEA,  LATAM,  Canada,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/157210-product-expert
-
-## 20. Senior Customer Success Manager - EMEA
-- **Company:** LaunchDarkly
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/157160-senior-customer-success-manager-emea
-
-## 21. Infrastructure Security Engineer
-- **Company:** Elevenlabs
-- **Location:** Belgium,  Bulgaria,  Croatia,  Czechia,  Denmark,  Hungary,  Ireland,  Italy,  Netherlands,  Poland,  Portugal,  Spain,  Sweden,  UK
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/157064-infrastructure-security-engineer
-
-## 22. Freelance - Spanish Data Annotation Specialist (100% Remote within Europe)
-- **Company:** Docplanner
+## 15. Chief Executive Officer [B2B SaaS] - Talent Pool
+- **Company:** saas.group
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/154012-freelance-spanish-data-annotation-specialist-100-remote-within-europe
+- **URL:** https://jobicy.com/jobs/151928-chief-executive-officer-b2b-saas-talent-pool
 
-## 23. Security Software Engineer
-- **Company:** Canonical
-- **Location:** Anywhere
+## 16. Senior People Business Partner
+- **Company:** Playson
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/149550-security-software-engineer
+- **URL:** https://jobicy.com/jobs/164888-senior-people-business-partner-4
 
-## 24. Engineering Manager - MLOps & Analytics
-- **Company:** Canonical
-- **Location:** Anywhere
+## 17. Manual QA Engineer (Game Client)
+- **Company:** Playson
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/149521-engineering-manager-mlops-analytics
+- **URL:** https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3
 
-## 25. Junior Linux Kernel Engineer - Ubuntu
-- **Company:** Canonical
-- **Location:** Anywhere
+## 18. English to Spanish Latin America Automotive Linguist
+- **Company:** Welo Global
+- **Location:** LATAM,  Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/149520-junior-linux-kernel-engineer-ubuntu
+- **URL:** https://jobicy.com/jobs/164871-english-to-spanish-latin-america-automotive-linguist
+
+## 19. English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content
+- **Company:** Welo Global
+- **Location:** Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2
+
+## 20. Business Intelligence Data Architect
+- **Company:** Contentstack
+- **Location:** Netherlands,  Portugal
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/164861-business-intelligence-data-architect-2
+
+## 21. Site Reliability Engineer in Hardware Infrastructure
+- **Company:** Nebius
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/164853-site-reliability-engineer-in-hardware-infrastructure-2
+
+## 22. Senior Technical Program Manager - New Data Center Launches
+- **Company:** Nebius
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/164851-senior-technical-program-manager-new-data-center-launches-2
+
+## 23. Senior Technical Product Manager - Inference Platform
+- **Company:** Nebius
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/164849-senior-technical-product-manager-inference-platform
+
+## 24. Senior Technical Product Manager - AI Compute Platform
+- **Company:** Nebius
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/164847-senior-technical-product-manager-ai-compute-platform-2
+
+## 25. LLM Engineer — Post-Training (Remote - Netherlands)
+- **Company:** EverAI
+- **Location:** Netherlands,  Portugal
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/164846-llm-engineer-post-training-remote-netherlands
