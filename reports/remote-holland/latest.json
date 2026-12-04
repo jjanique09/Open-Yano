@@ -1,6 +1,6 @@
 {
   "agent": "remote-holland-jobs",
-  "searchedAt": "2026-12-03T09:04:50.099Z",
+  "searchedAt": "2026-12-04T15:59:02.110Z",
   "query": "remote",
   "location": "Nederland",
   "indeedSearchUrl": "https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date",
@@ -14,203 +14,203 @@
   "jobCount": 25,
   "jobs": [
     {
-      "title": "Manual QA Engineer (Game Client)",
-      "company": "Playson",
-      "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Technical Support Engineer - night shifts",
-      "company": "Playson",
-      "url": "https://jobicy.com/jobs/158523-technical-support-engineer-night-shifts",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Embedded Devices Software Solution Sales Account Manager",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/158506-embedded-devices-software-solution-sales-account-manager",
-      "source": "jobicy",
-      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Embedded Linux Senior Software Engineer - Optimisation",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/158514-embedded-linux-senior-software-engineer-optimisation",
-      "source": "jobicy",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Containerization & Virtualisation Engineer",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/158494-containerization-virtualisation-engineer-2",
-      "source": "jobicy",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Account Director, Public Sector (DACH)",
-      "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/152152-account-director-public-sector-dach",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Development Lead",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/165449-development-lead",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Korean into English Copywriter",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/165444-korean-into-english-copywriter-2",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Lead Product Manager-Fleet Vertical (Europe)",
-      "company": "ChargePoint",
-      "url": "https://jobicy.com/jobs/165440-lead-product-manager-fleet-vertical-europe",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Dutch speaking Support Specialist",
+      "title": "Senior Field Sales Representative - The Hague",
       "company": "Lightspeed Commerce",
-      "url": "https://jobicy.com/jobs/165434-dutch-speaking-support-specialist-2",
-      "source": "jobicy",
-      "location": "Belgium,  Germany,  Netherlands,  UK",
-      "remoteHint": false
-    },
-    {
-      "title": "Social Support Contractor",
-      "company": "Eight Sleep",
-      "url": "https://jobicy.com/jobs/165432-social-support-contractor",
-      "source": "jobicy",
-      "location": "Europe,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Enterprise Account Executive, Growth | Remote | Netherlands",
-      "company": "Grafana Labs",
-      "url": "https://jobicy.com/jobs/165431-enterprise-account-executive-growth-remote-netherlands",
-      "source": "jobicy",
-      "location": "Netherlands",
-      "remoteHint": true
-    },
-    {
-      "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/165430-hydrus-voice-contributor-dutch-netherlands",
+      "url": "https://jobicy.com/jobs/167417-senior-field-sales-representative-the-hague",
       "source": "jobicy",
       "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "EMEA Partner & Alliances Lead",
-      "company": "LaunchDarkly",
-      "url": "https://jobicy.com/jobs/165367-emea-partner-alliances-lead",
+      "title": "Research Nurse Coordinator - EU",
+      "company": "Anteris Technologies",
+      "url": "https://jobicy.com/jobs/167412-research-nurse-coordinator-eu",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Social & Motion Brand Designer",
+      "company": "OKX",
+      "url": "https://jobicy.com/jobs/167411-social-motion-brand-designer",
       "source": "jobicy",
       "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Account Executive (German-Speaking)",
+      "title": "Professional Education Manager",
+      "company": "Anteris Technologies",
+      "url": "https://jobicy.com/jobs/167409-professional-education-manager",
+      "source": "jobicy",
+      "location": "Canada,  France,  Germany,  Netherlands,  Switzerland,  UK,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Social Media Manager/Global Social Media Lead",
+      "company": "OKX",
+      "url": "https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Head of Foundation",
+      "company": "Arbitrum Foundation",
+      "url": "https://jobicy.com/jobs/167401-head-of-foundation",
+      "source": "jobicy",
+      "location": "APAC,  Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Europe Learning Partner",
+      "company": "Playlab",
+      "url": "https://jobicy.com/jobs/167400-europe-learning-partner",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Head of Ecosystem Growth",
+      "company": "Arbitrum Foundation",
+      "url": "https://jobicy.com/jobs/167394-head-of-ecosystem-growth",
+      "source": "jobicy",
+      "location": "APAC,  Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Graduate Recruitment Analyst",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/166916-graduate-recruitment-analyst",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Enterprise Sales Executive (Payment Orchestration)",
+      "company": "Solidgate",
+      "url": "https://jobicy.com/jobs/166915-enterprise-sales-executive-payment-orchestration",
+      "source": "jobicy",
+      "location": "Austria,  Denmark,  Germany,  Netherlands,  Portugal,  Spain,  Sweden",
+      "remoteHint": false
+    },
+    {
+      "title": "Director of Talent Analytics",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/166912-director-of-talent-analytics",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Application Security Engineer",
+      "company": "Solidgate",
+      "url": "https://jobicy.com/jobs/166911-application-security-engineer-4",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Partner Solutions Architect , AI Builder",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/165366-account-executive-german-speaking",
+      "url": "https://jobicy.com/jobs/158826-partner-solutions-architect-ai-builder",
       "source": "jobicy",
-      "location": "EMEA",
+      "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Software Engineer in Hardware Infrastructure",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/165361-software-engineer-in-hardware-infrastructure-2",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Site Selection & Colocation Manager – Data Centers",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/165353-site-selection-colocation-manager-data-centers-2",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Enterprise Applications Engineer",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/165351-enterprise-applications-engineer",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "AI Trainers Network - Georgian",
+      "title": "AI Trainers Network - Vietnamese",
       "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158361-ai-trainers-network-georgian",
+      "url": "https://jobicy.com/jobs/158808-ai-trainers-network-vietnamese",
       "source": "jobicy",
-      "location": "Europe",
+      "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "UX Designer | EMEA | Contract",
-      "company": "Fueled",
-      "url": "https://jobicy.com/jobs/158378-ux-designer-emea-contract",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Finance Data Scientist",
-      "company": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/158354-finance-data-scientist",
-      "source": "jobicy",
-      "location": "Europe,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "AI Trainers Network - Korean and Chinese Simplified Bilingual",
+      "title": "AI Trainers Network - Uzbek",
       "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158333-ai-trainers-network-korean-and-chinese-simplified-bilingual",
+      "url": "https://jobicy.com/jobs/158807-ai-trainers-network-uzbek",
       "source": "jobicy",
-      "location": "Europe,  South Korea",
+      "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "AI Trainers Network - Dutch Talent Hub",
+      "title": "AI Trainers Network - Ukrainian",
       "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158317-ai-trainers-network-dutch-talent-hub",
+      "url": "https://jobicy.com/jobs/158806-ai-trainers-network-ukrainian",
       "source": "jobicy",
-      "location": "Belgium,  Canada,  France,  Germany,  Netherlands,  Spain,  UK",
+      "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Account Director, Central Banks & Regulators (EMEA)",
-      "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/158339-account-director-central-banks-regulators-emea",
+      "title": "AI Trainers Network - Twi",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158805-ai-trainers-network-twi",
       "source": "jobicy",
-      "location": "Belgium,  France,  Netherlands,  Spain",
+      "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Mobile Growth Manager",
-      "company": "Ruby Labs",
-      "url": "https://jobicy.com/jobs/158316-mobile-growth-manager",
+      "title": "AI Trainers Network - Turkish",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158804-ai-trainers-network-turkish",
       "source": "jobicy",
-      "location": "Europe",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "AI Trainers Network - Thai",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158803-ai-trainers-network-thai",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "AI Trainers Network - Tagalog",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158802-ai-trainers-network-tagalog",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "AI Trainers Network - Swedish",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158801-ai-trainers-network-swedish",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "AI Trainers Network - Welsh",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158809-ai-trainers-network-welsh",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "AI Trainers Network - Maori",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158788-ai-trainers-network-maori",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "AI Trainers Network - Malay",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158787-ai-trainers-network-malay",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "AI Trainers Network - Lithuanian",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian",
+      "source": "jobicy",
+      "location": "Anywhere",
       "remoteHint": false
     }
   ],
