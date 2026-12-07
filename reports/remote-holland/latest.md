@@ -1,158 +1,158 @@
 # Remote jobs — Netherlands
 
 **Query:** `remote` · **Location:** `Nederland`
-**Updated:** 2026-12-04T15:59:02.110Z · **Jobs:** 25
+**Updated:** 2026-12-07T20:48:04.158Z · **Jobs:** 25
 
 **Indeed (live search):** https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date
 
-**Sources:** jobicy:25, remoteok:25, remotive:14, indeed:search-link-only (no scrape key)
+**Sources:** jobicy:25, remoteok:25, remotive:12, indeed:search-link-only (no scrape key)
 
-## 1. Senior Field Sales Representative - The Hague
+## 1. Enterprise Account Executive - Benelux
+- **Company:** Pigment
+- **Location:** Netherlands
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/167945-enterprise-account-executive-benelux-3
+
+## 2. Commercial Director
+- **Company:** KoBold Metals Zambia
+- **Location:** Canada,  Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/167922-commercial-director
+
+## 3. Customer Success Manager, Public Sector EMEA (French Speaking)
+- **Company:** TRM Labs
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking
+
+## 4. Platform Infrastructure Engineer EU/UK remote (m/f/d)
+- **Company:** Pliant
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d
+
+## 5. Lead Software Engineer
+- **Company:** saas.group
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/167812-lead-software-engineer-3
+
+## 6. Engineering Manager - Authentication & Authorisation *remote* (m/f/d)
+- **Company:** Pliant
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d
+
+## 7. Senior Field Sales Account Executive - Rotterdam
 - **Company:** Lightspeed Commerce
 - **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167417-senior-field-sales-representative-the-hague
+- **URL:** https://jobicy.com/jobs/167807-senior-field-sales-account-executive-rotterdam
 
-## 2. Research Nurse Coordinator - EU
-- **Company:** Anteris Technologies
+## 8. Full-Stack Engineer
+- **Company:** saas.group
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167412-research-nurse-coordinator-eu
+- **URL:** https://jobicy.com/jobs/167800-full-stack-engineer-13
 
-## 3. Social & Motion Brand Designer
-- **Company:** OKX
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167411-social-motion-brand-designer
-
-## 4. Professional Education Manager
-- **Company:** Anteris Technologies
-- **Location:** Canada,  France,  Germany,  Netherlands,  Switzerland,  UK,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167409-professional-education-manager
-
-## 5. Senior Social Media Manager/Global Social Media Lead
-- **Company:** OKX
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead
-
-## 6. Head of Foundation
-- **Company:** Arbitrum Foundation
-- **Location:** APAC,  Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167401-head-of-foundation
-
-## 7. Europe Learning Partner
-- **Company:** Playlab
+## 9. Security Engineer *EU/UK remote* (m/f/d)
+- **Company:** Pliant
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167400-europe-learning-partner
+- **URL:** https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d
 
-## 8. Head of Ecosystem Growth
-- **Company:** Arbitrum Foundation
-- **Location:** APAC,  Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167394-head-of-ecosystem-growth
-
-## 9. Graduate Recruitment Analyst
+## 10. Senior Product Marketing Manager
 - **Company:** Canonical
 - **Location:** EMEA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/166916-graduate-recruitment-analyst
+- **URL:** https://jobicy.com/jobs/159446-senior-product-marketing-manager-9
 
-## 10. Enterprise Sales Executive (Payment Orchestration)
-- **Company:** Solidgate
-- **Location:** Austria,  Denmark,  Germany,  Netherlands,  Portugal,  Spain,  Sweden
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/166915-enterprise-sales-executive-payment-orchestration
-
-## 11. Director of Talent Analytics
+## 11. Senior Juju Software Engineer (Go)
 - **Company:** Canonical
 - **Location:** EMEA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/166912-director-of-talent-analytics
+- **URL:** https://jobicy.com/jobs/159443-senior-juju-software-engineer-go
 
-## 12. Application Security Engineer
-- **Company:** Solidgate
-- **Location:** Europe
+## 12. Senior Jira Administrator
+- **Company:** Canonical
+- **Location:** EMEA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/166911-application-security-engineer-4
+- **URL:** https://jobicy.com/jobs/159440-senior-jira-administrator
 
-## 13. Partner Solutions Architect , AI Builder
+## 13. Senior Design Researcher - User Science
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159436-senior-design-researcher-user-science
+
+## 14. Senior communications specialist - social media
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159432-senior-communications-specialist-social-media
+
+## 15. Senior Communications Manager - Analyst Relations
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159428-senior-communications-manager-analyst-relations
+
+## 16. Enterprise Sales Director, Benelux
+- **Company:** Sierra
+- **Location:** Netherlands
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159416-enterprise-sales-director-benelux
+
+## 17. Head of AI Native Operations
 - **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158826-partner-solutions-architect-ai-builder
+- **URL:** https://jobicy.com/jobs/159382-head-of-ai-native-operations
 
-## 14. AI Trainers Network - Vietnamese
-- **Company:** Welo Global
+## 18. OrioleDB Deployment Engineer
+- **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158808-ai-trainers-network-vietnamese
+- **URL:** https://jobicy.com/jobs/159380-orioledb-deployment-engineer
 
-## 15. AI Trainers Network - Uzbek
-- **Company:** Welo Global
+## 19. AWS Partner Marketing Manager
+- **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158807-ai-trainers-network-uzbek
+- **URL:** https://jobicy.com/jobs/159377-aws-partner-marketing-manager
 
-## 16. AI Trainers Network - Ukrainian
-- **Company:** Welo Global
+## 20. SDK Engineer - Python
+- **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158806-ai-trainers-network-ukrainian
+- **URL:** https://jobicy.com/jobs/159374-sdk-engineer-python
 
-## 17. AI Trainers Network - Twi
-- **Company:** Welo Global
+## 21. Platform Engineer, Edge & Networking
+- **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158805-ai-trainers-network-twi
+- **URL:** https://jobicy.com/jobs/159366-platform-engineer-edge-networking
 
-## 18. AI Trainers Network - Turkish
-- **Company:** Welo Global
+## 22. FinOps Engineer
+- **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158804-ai-trainers-network-turkish
+- **URL:** https://jobicy.com/jobs/159370-finops-engineer
 
-## 19. AI Trainers Network - Thai
-- **Company:** Welo Global
+## 23. Senior Product Designer
+- **Company:** CodePath
+- **Location:** LATAM,  Canada,  Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159345-senior-product-designer-18
+
+## 24. Senior Developer Relations, Twitter Brand Rep
+- **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158803-ai-trainers-network-thai
+- **URL:** https://jobicy.com/jobs/159353-senior-developer-relations-twitter-brand-rep
 
-## 20. AI Trainers Network - Tagalog
+## 25. English to German (Switzerland) Review Lead for UI, Marketing & Product Content
 - **Company:** Welo Global
-- **Location:** Anywhere
+- **Location:** Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158802-ai-trainers-network-tagalog
-
-## 21. AI Trainers Network - Swedish
-- **Company:** Welo Global
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158801-ai-trainers-network-swedish
-
-## 22. AI Trainers Network - Welsh
-- **Company:** Welo Global
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158809-ai-trainers-network-welsh
-
-## 23. AI Trainers Network - Maori
-- **Company:** Welo Global
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158788-ai-trainers-network-maori
-
-## 24. AI Trainers Network - Malay
-- **Company:** Welo Global
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158787-ai-trainers-network-malay
-
-## 25. AI Trainers Network - Lithuanian
-- **Company:** Welo Global
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian
+- **URL:** https://jobicy.com/jobs/159312-english-to-german-switzerland-review-lead-for-ui-marketing-product-content

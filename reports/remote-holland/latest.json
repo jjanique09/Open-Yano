@@ -1,216 +1,216 @@
 {
   "agent": "remote-holland-jobs",
-  "searchedAt": "2026-12-04T15:59:02.110Z",
+  "searchedAt": "2026-12-07T20:48:04.158Z",
   "query": "remote",
   "location": "Nederland",
   "indeedSearchUrl": "https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date",
   "sourcesUsed": [
     "jobicy:25",
     "remoteok:25",
-    "remotive:14",
+    "remotive:12",
     "indeed:search-link-only (no scrape key)"
   ],
   "errors": [],
   "jobCount": 25,
   "jobs": [
     {
-      "title": "Senior Field Sales Representative - The Hague",
-      "company": "Lightspeed Commerce",
-      "url": "https://jobicy.com/jobs/167417-senior-field-sales-representative-the-hague",
+      "title": "Enterprise Account Executive - Benelux",
+      "company": "Pigment",
+      "url": "https://jobicy.com/jobs/167945-enterprise-account-executive-benelux-3",
       "source": "jobicy",
       "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "Research Nurse Coordinator - EU",
-      "company": "Anteris Technologies",
-      "url": "https://jobicy.com/jobs/167412-research-nurse-coordinator-eu",
+      "title": "Commercial Director",
+      "company": "KoBold Metals Zambia",
+      "url": "https://jobicy.com/jobs/167922-commercial-director",
       "source": "jobicy",
-      "location": "Europe",
+      "location": "Canada,  Europe,  USA",
       "remoteHint": false
     },
     {
-      "title": "Social & Motion Brand Designer",
-      "company": "OKX",
-      "url": "https://jobicy.com/jobs/167411-social-motion-brand-designer",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Professional Education Manager",
-      "company": "Anteris Technologies",
-      "url": "https://jobicy.com/jobs/167409-professional-education-manager",
-      "source": "jobicy",
-      "location": "Canada,  France,  Germany,  Netherlands,  Switzerland,  UK,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior Social Media Manager/Global Social Media Lead",
-      "company": "OKX",
-      "url": "https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead",
+      "title": "Customer Success Manager, Public Sector EMEA (French Speaking)",
+      "company": "TRM Labs",
+      "url": "https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking",
       "source": "jobicy",
       "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Head of Foundation",
-      "company": "Arbitrum Foundation",
-      "url": "https://jobicy.com/jobs/167401-head-of-foundation",
+      "title": "Platform Infrastructure Engineer EU/UK remote (m/f/d)",
+      "company": "Pliant",
+      "url": "https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d",
       "source": "jobicy",
-      "location": "APAC,  Europe",
-      "remoteHint": false
+      "location": "Europe",
+      "remoteHint": true
     },
     {
-      "title": "Europe Learning Partner",
-      "company": "Playlab",
-      "url": "https://jobicy.com/jobs/167400-europe-learning-partner",
+      "title": "Lead Software Engineer",
+      "company": "saas.group",
+      "url": "https://jobicy.com/jobs/167812-lead-software-engineer-3",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Head of Ecosystem Growth",
-      "company": "Arbitrum Foundation",
-      "url": "https://jobicy.com/jobs/167394-head-of-ecosystem-growth",
+      "title": "Engineering Manager - Authentication & Authorisation *remote* (m/f/d)",
+      "company": "Pliant",
+      "url": "https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d",
       "source": "jobicy",
-      "location": "APAC,  Europe",
+      "location": "Europe",
+      "remoteHint": true
+    },
+    {
+      "title": "Senior Field Sales Account Executive - Rotterdam",
+      "company": "Lightspeed Commerce",
+      "url": "https://jobicy.com/jobs/167807-senior-field-sales-account-executive-rotterdam",
+      "source": "jobicy",
+      "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "Graduate Recruitment Analyst",
+      "title": "Full-Stack Engineer",
+      "company": "saas.group",
+      "url": "https://jobicy.com/jobs/167800-full-stack-engineer-13",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Security Engineer *EU/UK remote* (m/f/d)",
+      "company": "Pliant",
+      "url": "https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": true
+    },
+    {
+      "title": "Senior Product Marketing Manager",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/166916-graduate-recruitment-analyst",
+      "url": "https://jobicy.com/jobs/159446-senior-product-marketing-manager-9",
       "source": "jobicy",
       "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Enterprise Sales Executive (Payment Orchestration)",
-      "company": "Solidgate",
-      "url": "https://jobicy.com/jobs/166915-enterprise-sales-executive-payment-orchestration",
-      "source": "jobicy",
-      "location": "Austria,  Denmark,  Germany,  Netherlands,  Portugal,  Spain,  Sweden",
-      "remoteHint": false
-    },
-    {
-      "title": "Director of Talent Analytics",
+      "title": "Senior Juju Software Engineer (Go)",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/166912-director-of-talent-analytics",
+      "url": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
       "source": "jobicy",
       "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Application Security Engineer",
-      "company": "Solidgate",
-      "url": "https://jobicy.com/jobs/166911-application-security-engineer-4",
+      "title": "Senior Jira Administrator",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159440-senior-jira-administrator",
       "source": "jobicy",
-      "location": "Europe",
+      "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Partner Solutions Architect , AI Builder",
+      "title": "Senior Design Researcher - User Science",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159436-senior-design-researcher-user-science",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior communications specialist - social media",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159432-senior-communications-specialist-social-media",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Communications Manager - Analyst Relations",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159428-senior-communications-manager-analyst-relations",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Enterprise Sales Director, Benelux",
+      "company": "Sierra",
+      "url": "https://jobicy.com/jobs/159416-enterprise-sales-director-benelux",
+      "source": "jobicy",
+      "location": "Netherlands",
+      "remoteHint": false
+    },
+    {
+      "title": "Head of AI Native Operations",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/158826-partner-solutions-architect-ai-builder",
+      "url": "https://jobicy.com/jobs/159382-head-of-ai-native-operations",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "AI Trainers Network - Vietnamese",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158808-ai-trainers-network-vietnamese",
+      "title": "OrioleDB Deployment Engineer",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "AI Trainers Network - Uzbek",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158807-ai-trainers-network-uzbek",
+      "title": "AWS Partner Marketing Manager",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/159377-aws-partner-marketing-manager",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "AI Trainers Network - Ukrainian",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158806-ai-trainers-network-ukrainian",
+      "title": "SDK Engineer - Python",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/159374-sdk-engineer-python",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "AI Trainers Network - Twi",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158805-ai-trainers-network-twi",
+      "title": "Platform Engineer, Edge & Networking",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "AI Trainers Network - Turkish",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158804-ai-trainers-network-turkish",
+      "title": "FinOps Engineer",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/159370-finops-engineer",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "AI Trainers Network - Thai",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158803-ai-trainers-network-thai",
+      "title": "Senior Product Designer",
+      "company": "CodePath",
+      "url": "https://jobicy.com/jobs/159345-senior-product-designer-18",
+      "source": "jobicy",
+      "location": "LATAM,  Canada,  Europe,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Developer Relations, Twitter Brand Rep",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/159353-senior-developer-relations-twitter-brand-rep",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "AI Trainers Network - Tagalog",
+      "title": "English to German (Switzerland) Review Lead for UI, Marketing & Product Content",
       "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158802-ai-trainers-network-tagalog",
+      "url": "https://jobicy.com/jobs/159312-english-to-german-switzerland-review-lead-for-ui-marketing-product-content",
       "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "AI Trainers Network - Swedish",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158801-ai-trainers-network-swedish",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "AI Trainers Network - Welsh",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158809-ai-trainers-network-welsh",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "AI Trainers Network - Maori",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158788-ai-trainers-network-maori",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "AI Trainers Network - Malay",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158787-ai-trainers-network-malay",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "AI Trainers Network - Lithuanian",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian",
-      "source": "jobicy",
-      "location": "Anywhere",
+      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",
       "remoteHint": false
     }
   ],
