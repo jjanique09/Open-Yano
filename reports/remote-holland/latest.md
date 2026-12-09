@@ -1,158 +1,158 @@
 # Remote jobs — Netherlands
 
 **Query:** `remote` · **Location:** `Nederland`
-**Updated:** 2026-12-07T20:48:04.158Z · **Jobs:** 25
+**Updated:** 2026-12-09T22:28:53.096Z · **Jobs:** 25
 
 **Indeed (live search):** https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date
 
-**Sources:** jobicy:25, remoteok:25, remotive:12, indeed:search-link-only (no scrape key)
+**Sources:** jobicy:25, remoteok:25, remotive:11, indeed:search-link-only (no scrape key)
 
-## 1. Enterprise Account Executive - Benelux
-- **Company:** Pigment
+## 1. Customer Success Manager- Media Buyers (m/f/d)
+- **Company:** Kayzen
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/168139-customer-success-manager-media-buyers-m-f-d
+
+## 2. Lead ML/AI Platform Engineer (EU, EMEA Remote)
+- **Company:** SavvyMoney
+- **Location:** EMEA,  Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote
+
+## 3. Project Lion - Senior Prompt Engineer - Netherland (Remote, Part-Time)
+- **Company:** Welo Global
 - **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167945-enterprise-account-executive-benelux-3
+- **URL:** https://jobicy.com/jobs/159778-project-lion-senior-prompt-engineer-netherland-remote-part-time
 
-## 2. Commercial Director
-- **Company:** KoBold Metals Zambia
+## 4. Full Stack Engineer
+- **Company:** infisical
+- **Location:** Brazil,  Canada,  Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159681-full-stack-engineer-8
+
+## 5. Senior Full Stack Engineer
+- **Company:** infisical
+- **Location:** Brazil,  Canada,  Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159679-senior-full-stack-engineer-10
+
+## 6. Senior Security Engineer, Identity and Access Management
+- **Company:** HackerOne
+- **Location:** Netherlands,  UK,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/154842-senior-security-engineer-identity-and-access-management
+
+## 7. Senior / Staff Threat Intelligence Analyst, Hacks
+- **Company:** TRM Labs
+- **Location:** EMEA,  Singapore,  South Korea,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/154835-senior-staff-threat-intelligence-analyst-hacks
+
+## 8. Accounts Payable Clerk (Entry Level Opportunity)
+- **Company:** Canonical
+- **Location:** EMEA,  UK
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/148299-accounts-payable-clerk-entry-level-opportunity-2
+
+## 9. Global Director, Mid-Market Onboarding
+- **Company:** Cloudbeds
 - **Location:** Canada,  Europe,  USA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167922-commercial-director
+- **URL:** https://jobicy.com/jobs/148660-global-director-mid-market-onboarding
 
-## 3. Customer Success Manager, Public Sector EMEA (French Speaking)
-- **Company:** TRM Labs
-- **Location:** EMEA
+## 10. Accounts Payable Clerk (Entry Level Opportunity)
+- **Company:** Canonical
+- **Location:** EMEA,  UK
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking
+- **URL:** https://jobicy.com/jobs/145235-accounts-payable-clerk-entry-level-opportunity
 
-## 4. Platform Infrastructure Engineer EU/UK remote (m/f/d)
+## 11. Head of Product - Growth *EU/UK remote*(m/f/d)
 - **Company:** Pliant
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d
+- **URL:** https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d
 
-## 5. Lead Software Engineer
-- **Company:** saas.group
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167812-lead-software-engineer-3
-
-## 6. Engineering Manager - Authentication & Authorisation *remote* (m/f/d)
+## 12. Engineering Manager - Platform Core *EU/UK remote* (m/f/d)
 - **Company:** Pliant
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d
+- **URL:** https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d
 
-## 7. Senior Field Sales Account Executive - Rotterdam
-- **Company:** Lightspeed Commerce
+## 13. Senior Solutions Architect - NL
+- **Company:** GitLab
 - **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167807-senior-field-sales-account-executive-rotterdam
+- **URL:** https://jobicy.com/jobs/168014-senior-solutions-architect-nl
 
-## 8. Full-Stack Engineer
-- **Company:** saas.group
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167800-full-stack-engineer-13
-
-## 9. Security Engineer *EU/UK remote* (m/f/d)
+## 14. (Senior) Product Manager - Member Management (m/f/d)
 - **Company:** Pliant
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d
+- **URL:** https://jobicy.com/jobs/167994-senior-product-manager-member-management-m-f-d
 
-## 10. Senior Product Marketing Manager
-- **Company:** Canonical
+## 15. Account Executive - CFO Solutions
+- **Company:** Drivetrain
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/167992-account-executive-cfo-solutions
+
+## 16. Partner Engineer
+- **Company:** Contentstack
 - **Location:** EMEA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159446-senior-product-marketing-manager-9
+- **URL:** https://jobicy.com/jobs/167986-partner-engineer-3
 
-## 11. Senior Juju Software Engineer (Go)
-- **Company:** Canonical
-- **Location:** EMEA
+## 17. Developer Advocate
+- **Company:** Elevenlabs
+- **Location:** Europe,  USA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159443-senior-juju-software-engineer-go
+- **URL:** https://jobicy.com/jobs/164670-developer-advocate-3
 
-## 12. Senior Jira Administrator
-- **Company:** Canonical
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159440-senior-jira-administrator
-
-## 13. Senior Design Researcher - User Science
-- **Company:** Canonical
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159436-senior-design-researcher-user-science
-
-## 14. Senior communications specialist - social media
-- **Company:** Canonical
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159432-senior-communications-specialist-social-media
-
-## 15. Senior Communications Manager - Analyst Relations
-- **Company:** Canonical
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159428-senior-communications-manager-analyst-relations
-
-## 16. Enterprise Sales Director, Benelux
-- **Company:** Sierra
-- **Location:** Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159416-enterprise-sales-director-benelux
-
-## 17. Head of AI Native Operations
-- **Company:** Supabase
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159382-head-of-ai-native-operations
-
-## 18. OrioleDB Deployment Engineer
-- **Company:** Supabase
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159380-orioledb-deployment-engineer
-
-## 19. AWS Partner Marketing Manager
-- **Company:** Supabase
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159377-aws-partner-marketing-manager
-
-## 20. SDK Engineer - Python
-- **Company:** Supabase
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159374-sdk-engineer-python
-
-## 21. Platform Engineer, Edge & Networking
-- **Company:** Supabase
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159366-platform-engineer-edge-networking
-
-## 22. FinOps Engineer
-- **Company:** Supabase
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159370-finops-engineer
-
-## 23. Senior Product Designer
-- **Company:** CodePath
-- **Location:** LATAM,  Canada,  Europe,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159345-senior-product-designer-18
-
-## 24. Senior Developer Relations, Twitter Brand Rep
-- **Company:** Supabase
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159353-senior-developer-relations-twitter-brand-rep
-
-## 25. English to German (Switzerland) Review Lead for UI, Marketing & Product Content
+## 18. Freelance Sign Language interpreter applications
 - **Company:** Welo Global
-- **Location:** Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/159312-english-to-german-switzerland-review-lead-for-ui-marketing-product-content
+- **URL:** https://jobicy.com/jobs/159634-freelance-sign-language-interpreter-applications
+
+## 19. Freelance Patent Linguists | English into Slovenian- Biology
+- **Company:** Welo Global
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159633-freelance-patent-linguists-english-into-slovenian-biology-2
+
+## 20. Freelance interpreter applications
+- **Company:** Welo Global
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159626-freelance-interpreter-applications
+
+## 21. English to German Linguist for Life Sciences
+- **Company:** Welo Global
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159609-english-to-german-linguist-for-life-sciences
+
+## 22. Web Developer
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159606-web-developer
+
+## 23. Visual Designer
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159605-visual-designer
+
+## 24. UX Designer - Infrastructure
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159604-ux-designer-infrastructure
+
+## 25. UX Designer - Developer experience
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/159603-ux-designer-developer-experience

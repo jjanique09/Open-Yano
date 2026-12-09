@@ -1,216 +1,216 @@
 {
   "agent": "remote-holland-jobs",
-  "searchedAt": "2026-12-07T20:48:04.158Z",
+  "searchedAt": "2026-12-09T22:28:53.096Z",
   "query": "remote",
   "location": "Nederland",
   "indeedSearchUrl": "https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date",
   "sourcesUsed": [
     "jobicy:25",
     "remoteok:25",
-    "remotive:12",
+    "remotive:11",
     "indeed:search-link-only (no scrape key)"
   ],
   "errors": [],
   "jobCount": 25,
   "jobs": [
     {
-      "title": "Enterprise Account Executive - Benelux",
-      "company": "Pigment",
-      "url": "https://jobicy.com/jobs/167945-enterprise-account-executive-benelux-3",
+      "title": "Customer Success Manager- Media Buyers (m/f/d)",
+      "company": "Kayzen",
+      "url": "https://jobicy.com/jobs/168139-customer-success-manager-media-buyers-m-f-d",
       "source": "jobicy",
-      "location": "Netherlands",
+      "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Commercial Director",
-      "company": "KoBold Metals Zambia",
-      "url": "https://jobicy.com/jobs/167922-commercial-director",
+      "title": "Lead ML/AI Platform Engineer (EU, EMEA Remote)",
+      "company": "SavvyMoney",
+      "url": "https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote",
+      "source": "jobicy",
+      "location": "EMEA,  Europe",
+      "remoteHint": true
+    },
+    {
+      "title": "Project Lion - Senior Prompt Engineer - Netherland (Remote, Part-Time)",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/159778-project-lion-senior-prompt-engineer-netherland-remote-part-time",
+      "source": "jobicy",
+      "location": "Netherlands",
+      "remoteHint": true
+    },
+    {
+      "title": "Full Stack Engineer",
+      "company": "infisical",
+      "url": "https://jobicy.com/jobs/159681-full-stack-engineer-8",
+      "source": "jobicy",
+      "location": "Brazil,  Canada,  Europe,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Full Stack Engineer",
+      "company": "infisical",
+      "url": "https://jobicy.com/jobs/159679-senior-full-stack-engineer-10",
+      "source": "jobicy",
+      "location": "Brazil,  Canada,  Europe,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Security Engineer, Identity and Access Management",
+      "company": "HackerOne",
+      "url": "https://jobicy.com/jobs/154842-senior-security-engineer-identity-and-access-management",
+      "source": "jobicy",
+      "location": "Netherlands,  UK,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior / Staff Threat Intelligence Analyst, Hacks",
+      "company": "TRM Labs",
+      "url": "https://jobicy.com/jobs/154835-senior-staff-threat-intelligence-analyst-hacks",
+      "source": "jobicy",
+      "location": "EMEA,  Singapore,  South Korea,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Accounts Payable Clerk (Entry Level Opportunity)",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/148299-accounts-payable-clerk-entry-level-opportunity-2",
+      "source": "jobicy",
+      "location": "EMEA,  UK",
+      "remoteHint": false
+    },
+    {
+      "title": "Global Director, Mid-Market Onboarding",
+      "company": "Cloudbeds",
+      "url": "https://jobicy.com/jobs/148660-global-director-mid-market-onboarding",
       "source": "jobicy",
       "location": "Canada,  Europe,  USA",
       "remoteHint": false
     },
     {
-      "title": "Customer Success Manager, Public Sector EMEA (French Speaking)",
-      "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking",
+      "title": "Accounts Payable Clerk (Entry Level Opportunity)",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/145235-accounts-payable-clerk-entry-level-opportunity",
       "source": "jobicy",
-      "location": "EMEA",
+      "location": "EMEA,  UK",
       "remoteHint": false
     },
     {
-      "title": "Platform Infrastructure Engineer EU/UK remote (m/f/d)",
+      "title": "Head of Product - Growth *EU/UK remote*(m/f/d)",
       "company": "Pliant",
-      "url": "https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d",
+      "url": "https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": true
     },
     {
-      "title": "Lead Software Engineer",
-      "company": "saas.group",
-      "url": "https://jobicy.com/jobs/167812-lead-software-engineer-3",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Engineering Manager - Authentication & Authorisation *remote* (m/f/d)",
+      "title": "Engineering Manager - Platform Core *EU/UK remote* (m/f/d)",
       "company": "Pliant",
-      "url": "https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d",
+      "url": "https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": true
     },
     {
-      "title": "Senior Field Sales Account Executive - Rotterdam",
-      "company": "Lightspeed Commerce",
-      "url": "https://jobicy.com/jobs/167807-senior-field-sales-account-executive-rotterdam",
+      "title": "Senior Solutions Architect - NL",
+      "company": "GitLab",
+      "url": "https://jobicy.com/jobs/168014-senior-solutions-architect-nl",
       "source": "jobicy",
       "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "Full-Stack Engineer",
-      "company": "saas.group",
-      "url": "https://jobicy.com/jobs/167800-full-stack-engineer-13",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Security Engineer *EU/UK remote* (m/f/d)",
+      "title": "(Senior) Product Manager - Member Management (m/f/d)",
       "company": "Pliant",
-      "url": "https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d",
+      "url": "https://jobicy.com/jobs/167994-senior-product-manager-member-management-m-f-d",
       "source": "jobicy",
       "location": "Europe",
-      "remoteHint": true
+      "remoteHint": false
     },
     {
-      "title": "Senior Product Marketing Manager",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159446-senior-product-marketing-manager-9",
+      "title": "Account Executive - CFO Solutions",
+      "company": "Drivetrain",
+      "url": "https://jobicy.com/jobs/167992-account-executive-cfo-solutions",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Partner Engineer",
+      "company": "Contentstack",
+      "url": "https://jobicy.com/jobs/167986-partner-engineer-3",
       "source": "jobicy",
       "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Senior Juju Software Engineer (Go)",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
+      "title": "Developer Advocate",
+      "company": "Elevenlabs",
+      "url": "https://jobicy.com/jobs/164670-developer-advocate-3",
       "source": "jobicy",
-      "location": "EMEA",
+      "location": "Europe,  USA",
       "remoteHint": false
     },
     {
-      "title": "Senior Jira Administrator",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159440-senior-jira-administrator",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior Design Researcher - User Science",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159436-senior-design-researcher-user-science",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior communications specialist - social media",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159432-senior-communications-specialist-social-media",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior Communications Manager - Analyst Relations",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159428-senior-communications-manager-analyst-relations",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Enterprise Sales Director, Benelux",
-      "company": "Sierra",
-      "url": "https://jobicy.com/jobs/159416-enterprise-sales-director-benelux",
-      "source": "jobicy",
-      "location": "Netherlands",
-      "remoteHint": false
-    },
-    {
-      "title": "Head of AI Native Operations",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/159382-head-of-ai-native-operations",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "OrioleDB Deployment Engineer",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "AWS Partner Marketing Manager",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/159377-aws-partner-marketing-manager",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "SDK Engineer - Python",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/159374-sdk-engineer-python",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "Platform Engineer, Edge & Networking",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "FinOps Engineer",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/159370-finops-engineer",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "CodePath",
-      "url": "https://jobicy.com/jobs/159345-senior-product-designer-18",
-      "source": "jobicy",
-      "location": "LATAM,  Canada,  Europe,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior Developer Relations, Twitter Brand Rep",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/159353-senior-developer-relations-twitter-brand-rep",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "English to German (Switzerland) Review Lead for UI, Marketing & Product Content",
+      "title": "Freelance Sign Language interpreter applications",
       "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/159312-english-to-german-switzerland-review-lead-for-ui-marketing-product-content",
+      "url": "https://jobicy.com/jobs/159634-freelance-sign-language-interpreter-applications",
       "source": "jobicy",
-      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Freelance Patent Linguists | English into Slovenian- Biology",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/159633-freelance-patent-linguists-english-into-slovenian-biology-2",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Freelance interpreter applications",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/159626-freelance-interpreter-applications",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "English to German Linguist for Life Sciences",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/159609-english-to-german-linguist-for-life-sciences",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Web Developer",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159606-web-developer",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Visual Designer",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159605-visual-designer",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "UX Designer - Infrastructure",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "UX Designer - Developer experience",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/159603-ux-designer-developer-experience",
+      "source": "jobicy",
+      "location": "EMEA",
       "remoteHint": false
     }
   ],
