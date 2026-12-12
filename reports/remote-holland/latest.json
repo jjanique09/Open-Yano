@@ -1,6 +1,6 @@
 {
   "agent": "remote-holland-jobs",
-  "searchedAt": "2026-12-09T22:28:53.096Z",
+  "searchedAt": "2026-12-12T00:32:41.921Z",
   "query": "remote",
   "location": "Nederland",
   "indeedSearchUrl": "https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date",
@@ -14,204 +14,204 @@
   "jobCount": 25,
   "jobs": [
     {
-      "title": "Customer Success Manager- Media Buyers (m/f/d)",
-      "company": "Kayzen",
-      "url": "https://jobicy.com/jobs/168139-customer-success-manager-media-buyers-m-f-d",
+      "title": "Director of Self Serve",
+      "company": "Paddle",
+      "url": "https://jobicy.com/jobs/168526-director-of-self-serve-2",
       "source": "jobicy",
-      "location": "Europe",
+      "location": "Canada,  Ireland,  Netherlands,  Portugal,  UK,  USA",
       "remoteHint": false
     },
     {
-      "title": "Lead ML/AI Platform Engineer (EU, EMEA Remote)",
-      "company": "SavvyMoney",
-      "url": "https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote",
+      "title": "Business Development Representative - Nordics",
+      "company": "Chainguard",
+      "url": "https://jobicy.com/jobs/168524-business-development-representative-nordics-3",
       "source": "jobicy",
-      "location": "EMEA,  Europe",
-      "remoteHint": true
-    },
-    {
-      "title": "Project Lion - Senior Prompt Engineer - Netherland (Remote, Part-Time)",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/159778-project-lion-senior-prompt-engineer-netherland-remote-part-time",
-      "source": "jobicy",
-      "location": "Netherlands",
-      "remoteHint": true
-    },
-    {
-      "title": "Full Stack Engineer",
-      "company": "infisical",
-      "url": "https://jobicy.com/jobs/159681-full-stack-engineer-8",
-      "source": "jobicy",
-      "location": "Brazil,  Canada,  Europe,  USA",
+      "location": "Denmark,  Netherlands,  Sweden,  UK",
       "remoteHint": false
     },
     {
-      "title": "Senior Full Stack Engineer",
-      "company": "infisical",
-      "url": "https://jobicy.com/jobs/159679-senior-full-stack-engineer-10",
-      "source": "jobicy",
-      "location": "Brazil,  Canada,  Europe,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior Security Engineer, Identity and Access Management",
-      "company": "HackerOne",
-      "url": "https://jobicy.com/jobs/154842-senior-security-engineer-identity-and-access-management",
-      "source": "jobicy",
-      "location": "Netherlands,  UK,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior / Staff Threat Intelligence Analyst, Hacks",
+      "title": "Customer Success Manager, Public Sector (German Speaking)",
       "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/154835-senior-staff-threat-intelligence-analyst-hacks",
+      "url": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking",
       "source": "jobicy",
-      "location": "EMEA,  Singapore,  South Korea,  USA",
+      "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Accounts Payable Clerk (Entry Level Opportunity)",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/148299-accounts-payable-clerk-entry-level-opportunity-2",
+      "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
+      "company": "Panopto",
+      "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
       "source": "jobicy",
-      "location": "EMEA,  UK",
+      "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Global Director, Mid-Market Onboarding",
-      "company": "Cloudbeds",
-      "url": "https://jobicy.com/jobs/148660-global-director-mid-market-onboarding",
+      "title": "Growth Manager, GEO / AEO",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/168506-growth-manager-geo-aeo",
       "source": "jobicy",
-      "location": "Canada,  Europe,  USA",
+      "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Accounts Payable Clerk (Entry Level Opportunity)",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/145235-accounts-payable-clerk-entry-level-opportunity",
+      "title": "Senior Manager, Demand Generation",
+      "company": "Lifted",
+      "url": "https://jobicy.com/jobs/168505-senior-manager-demand-generation",
       "source": "jobicy",
-      "location": "EMEA,  UK",
+      "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Head of Product - Growth *EU/UK remote*(m/f/d)",
-      "company": "Pliant",
-      "url": "https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d",
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
       "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": true
+      "location": "Anywhere",
+      "remoteHint": false
     },
     {
-      "title": "Engineering Manager - Platform Core *EU/UK remote* (m/f/d)",
-      "company": "Pliant",
-      "url": "https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d",
+      "title": "Legal Operations Specialist",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/168503-legal-operations-specialist",
       "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": true
+      "location": "Anywhere",
+      "remoteHint": false
     },
     {
-      "title": "Senior Solutions Architect - NL",
-      "company": "GitLab",
-      "url": "https://jobicy.com/jobs/168014-senior-solutions-architect-nl",
+      "title": "Addiction Therapist (LPC or LCSW + LCDC in Pennsylvania)",
+      "company": "Sunflower Sober",
+      "url": "https://jobicy.com/jobs/168502-addiction-therapist-lpc-or-lcsw-lcdc-in-pennsylvania",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Manager, Content & Brand",
+      "company": "Lifted",
+      "url": "https://jobicy.com/jobs/168500-senior-manager-content-brand",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "People Systems & Payroll Analyst",
+      "company": "Carrot",
+      "url": "https://jobicy.com/jobs/168499-people-systems-payroll-analyst",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Director, Emergency Cash Fundraising and GTM",
+      "company": "GiveDirectly",
+      "url": "https://jobicy.com/jobs/168498-senior-director-emergency-cash-fundraising-and-gtm",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "Financial Data Sales Associate, EMEA",
+      "company": "Databento",
+      "url": "https://jobicy.com/jobs/168497-financial-data-sales-associate-emea",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "Early Childhood Math Teacher (PT)",
+      "company": "Think Academy US",
+      "url": "https://jobicy.com/jobs/168496-early-childhood-math-teacher-pt",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "Strategic Account Executive - Netherlands",
+      "company": "Elevenlabs",
+      "url": "https://jobicy.com/jobs/168490-strategic-account-executive-netherlands-2",
       "source": "jobicy",
       "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "(Senior) Product Manager - Member Management (m/f/d)",
-      "company": "Pliant",
-      "url": "https://jobicy.com/jobs/167994-senior-product-manager-member-management-m-f-d",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Account Executive - CFO Solutions",
-      "company": "Drivetrain",
-      "url": "https://jobicy.com/jobs/167992-account-executive-cfo-solutions",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Partner Engineer",
-      "company": "Contentstack",
-      "url": "https://jobicy.com/jobs/167986-partner-engineer-3",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Developer Advocate",
+      "title": "Production Manager (English Speaking)",
       "company": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/164670-developer-advocate-3",
+      "url": "https://jobicy.com/jobs/168488-production-manager-english-speaking",
       "source": "jobicy",
-      "location": "Europe,  USA",
+      "location": "Canada,  Germany,  Netherlands,  Poland,  Spain,  Sweden,  UK,  USA",
       "remoteHint": false
     },
     {
-      "title": "Freelance Sign Language interpreter applications",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/159634-freelance-sign-language-interpreter-applications",
+      "title": "SEO & AI Search Specialist",
+      "company": "saas.group",
+      "url": "https://jobicy.com/jobs/168487-seo-ai-search-specialist",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Freelance Patent Linguists | English into Slovenian- Biology",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/159633-freelance-patent-linguists-english-into-slovenian-biology-2",
+      "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+      "company": "Lemonade",
+      "url": "https://jobicy.com/jobs/168468-claims-experience-advocate-french-market-netherlands-or-france-remote-2",
+      "source": "jobicy",
+      "location": "France,  Netherlands",
+      "remoteHint": true
+    },
+    {
+      "title": "Mid/Senior Backend Engineer (Banking)",
+      "company": "Solidgate",
+      "url": "https://jobicy.com/jobs/168467-mid-senior-backend-engineer-banking",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Freelance interpreter applications",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/159626-freelance-interpreter-applications",
+      "title": "Staff Product Manager, Mobile",
+      "company": "Stripe",
+      "url": "https://jobicy.com/jobs/168466-staff-product-manager-mobile-2",
+      "source": "jobicy",
+      "location": "EMEA,  Canada,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Global Employer Brand Manager",
+      "company": "Solidgate",
+      "url": "https://jobicy.com/jobs/168462-global-employer-brand-manager",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "English to German Linguist for Life Sciences",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/159609-english-to-german-linguist-for-life-sciences",
+      "title": "Director of Sales",
+      "company": "RootstockLabs Ltd.",
+      "url": "https://jobicy.com/jobs/168410-director-of-sales-3",
+      "source": "jobicy",
+      "location": "LATAM,  Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Capital Formation Manager",
+      "company": "RootstockLabs Ltd.",
+      "url": "https://jobicy.com/jobs/168403-capital-formation-manager",
+      "source": "jobicy",
+      "location": "LATAM,  Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Community Intern (Reedsy Learning)",
+      "company": "Reedsy",
+      "url": "https://jobicy.com/jobs/161092-community-intern-reedsy-learning",
+      "source": "jobicy",
+      "location": "Canada,  France,  Netherlands,  Spain,  UK,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Quality Assurance Engineer - Remote Europe",
+      "company": "Reedsy",
+      "url": "https://jobicy.com/jobs/161089-quality-assurance-engineer-remote-europe",
       "source": "jobicy",
       "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Web Developer",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159606-web-developer",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Visual Designer",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159605-visual-designer",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "UX Designer - Infrastructure",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "UX Designer - Developer experience",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/159603-ux-designer-developer-experience",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
+      "remoteHint": true
     }
   ],
   "summary": "Collected 25 remote/Holland-oriented listings (Jobicy NL feed + public boards). Open Indeed for more: https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date"
