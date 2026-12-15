@@ -1,158 +1,158 @@
 # Remote jobs — Netherlands
 
 **Query:** `remote` · **Location:** `Nederland`
-**Updated:** 2026-12-12T00:32:41.921Z · **Jobs:** 25
+**Updated:** 2026-12-15T03:41:01.739Z · **Jobs:** 25
 
 **Indeed (live search):** https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date
 
-**Sources:** jobicy:25, remoteok:25, remotive:11, indeed:search-link-only (no scrape key)
+**Sources:** jobicy:25, remoteok:25, remotive:10, indeed:search-link-only (no scrape key)
 
-## 1. Director of Self Serve
-- **Company:** Paddle
-- **Location:** Canada,  Ireland,  Netherlands,  Portugal,  UK,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168526-director-of-self-serve-2
-
-## 2. Business Development Representative - Nordics
-- **Company:** Chainguard
-- **Location:** Denmark,  Netherlands,  Sweden,  UK
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168524-business-development-representative-nordics-3
-
-## 3. Customer Success Manager, Public Sector (German Speaking)
-- **Company:** TRM Labs
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking
-
-## 4. Customer Success Manager, Elai Contractor (Central/Eastern Europe)
-- **Company:** Panopto
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe
-
-## 5. Growth Manager, GEO / AEO
+## 1. Product Manager - Administration & Governance
 - **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168506-growth-manager-geo-aeo
+- **URL:** https://jobicy.com/jobs/168900-product-manager-administration-governance
 
-## 6. Senior Manager, Demand Generation
-- **Company:** Lifted
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168505-senior-manager-demand-generation
-
-## 7. Software Engineer
-- **Company:** Carrot
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168504-software-engineer-19
-
-## 8. Legal Operations Specialist
+## 2. Software Engineer - AI Tooling Infrastructure
 - **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168503-legal-operations-specialist
+- **URL:** https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure
 
-## 9. Addiction Therapist (LPC or LCSW + LCDC in Pennsylvania)
-- **Company:** Sunflower Sober
+## 3. Software Engineer - Turso
+- **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168502-addiction-therapist-lpc-or-lcsw-lcdc-in-pennsylvania
+- **URL:** https://jobicy.com/jobs/168883-software-engineer-turso
 
-## 10. Senior Manager, Content & Brand
-- **Company:** Lifted
+## 4. Head of New Media
+- **Company:** Supabase
 - **Location:** Anywhere
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168500-senior-manager-content-brand
+- **URL:** https://jobicy.com/jobs/168872-head-of-new-media
 
-## 11. People Systems & Payroll Analyst
-- **Company:** Carrot
-- **Location:** Anywhere
+## 5. Field Technical Lead – Data Center Deployments
+- **Company:** Nebius
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168499-people-systems-payroll-analyst
+- **URL:** https://jobicy.com/jobs/168868-field-technical-lead-data-center-deployments-3
 
-## 12. Senior Director, Emergency Cash Fundraising and GTM
-- **Company:** GiveDirectly
-- **Location:** Anywhere
+## 6. Manager of Implementations, High Touch - EMEA
+- **Company:** Ashby
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168498-senior-director-emergency-cash-fundraising-and-gtm
+- **URL:** https://jobicy.com/jobs/168866-manager-of-implementations-high-touch-emea-2
 
-## 13. Financial Data Sales Associate, EMEA
-- **Company:** Databento
-- **Location:** Anywhere
+## 7. Detection & Response Engineer
+- **Company:** Nebius
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168497-financial-data-sales-associate-emea
+- **URL:** https://jobicy.com/jobs/168865-detection-response-engineer-3
 
-## 14. Early Childhood Math Teacher (PT)
-- **Company:** Think Academy US
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168496-early-childhood-math-teacher-pt
-
-## 15. Strategic Account Executive - Netherlands
-- **Company:** Elevenlabs
+## 8. Community Manager
+- **Company:** OKX
 - **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168490-strategic-account-executive-netherlands-2
+- **URL:** https://jobicy.com/jobs/168861-community-manager-2
 
-## 16. Production Manager (English Speaking)
-- **Company:** Elevenlabs
-- **Location:** Canada,  Germany,  Netherlands,  Poland,  Spain,  Sweden,  UK,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168488-production-manager-english-speaking
-
-## 17. SEO & AI Search Specialist
-- **Company:** saas.group
+## 9. Data Center - Supply Chain Manager (EMEA)
+- **Company:** Nebius
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168487-seo-ai-search-specialist
+- **URL:** https://jobicy.com/jobs/168860-data-center-supply-chain-manager-emea-3
 
-## 18. Claims Experience Advocate, French Market (Netherlands or France remote)
-- **Company:** Lemonade
+## 10. Head of Risk
+- **Company:** Keyrock
+- **Location:** Belgium,  France,  Germany,  Netherlands,  Poland,  Portugal,  Spain,  Switzerland,  UK
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/162076-head-of-risk
+
+## 11. Frontend Software Engineer
+- **Company:** Wayflyer
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/161933-frontend-software-engineer
+
+## 12. Full Stack Software Engineer
+- **Company:** Wayflyer
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/161930-full-stack-software-engineer-3
+
+## 13. Backend Software Engineer
+- **Company:** Wayflyer
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/161926-backend-software-engineer-3
+
+## 14. Enterprise Sales Executive, AI Solutions
+- **Company:** Toptal
+- **Location:** LATAM,  Canada,  Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/161750-enterprise-sales-executive-ai-solutions-2
+
+## 15. Account Manager
+- **Company:** Cloudbeds
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/161748-account-manager-18
+
+## 16. (Senior) Product Marketing Manager (m/f/d)
+- **Company:** Kayzen
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/161762-senior-product-marketing-manager-m-f-d
+
+## 17. Research Scientist - Generative Audio
+- **Company:** Spotify
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/155214-research-scientist-generative-audio
+
+## 18. Senior Compliance Manager, Derivatives Trade Reporting
+- **Company:** OKX
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/161720-senior-compliance-manager-derivatives-trade-reporting
+
+## 19. Solutions Architect - NL
+- **Company:** GitLab
+- **Location:** Netherlands
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/168842-solutions-architect-nl
+
+## 20. Associate Account Manager
+- **Company:** Rain
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/168814-associate-account-manager-3
+
+## 21. Commercial Account Executive, Belux
+- **Company:** GitLab
 - **Location:** France,  Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168468-claims-experience-advocate-french-market-netherlands-or-france-remote-2
+- **URL:** https://jobicy.com/jobs/168812-commercial-account-executive-belux
 
-## 19. Mid/Senior Backend Engineer (Banking)
+## 22. Senior Staff Engineer - Business Spend
+- **Company:** Pleo
+- **Location:** Denmark,  Netherlands,  Portugal,  Spain,  UK
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/168774-senior-staff-engineer-business-spend
+
+## 23. Head of Security Engineering
 - **Company:** Solidgate
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168467-mid-senior-backend-engineer-banking
+- **URL:** https://jobicy.com/jobs/168742-head-of-security-engineering-2
 
-## 20. Staff Product Manager, Mobile
-- **Company:** Stripe
-- **Location:** EMEA,  Canada,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168466-staff-product-manager-mobile-2
-
-## 21. Global Employer Brand Manager
+## 24. Global Recruiter
 - **Company:** Solidgate
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168462-global-employer-brand-manager
+- **URL:** https://jobicy.com/jobs/168738-global-recruiter-2
 
-## 22. Director of Sales
-- **Company:** RootstockLabs Ltd.
-- **Location:** LATAM,  Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168410-director-of-sales-3
-
-## 23. Capital Formation Manager
-- **Company:** RootstockLabs Ltd.
-- **Location:** LATAM,  Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/168403-capital-formation-manager
-
-## 24. Community Intern (Reedsy Learning)
-- **Company:** Reedsy
-- **Location:** Canada,  France,  Netherlands,  Spain,  UK,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/161092-community-intern-reedsy-learning
-
-## 25. Quality Assurance Engineer - Remote Europe
-- **Company:** Reedsy
+## 25. Middle/Senior Recruiter
+- **Company:** Solidgate
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/161089-quality-assurance-engineer-remote-europe
+- **URL:** https://jobicy.com/jobs/168734-middle-senior-recruiter

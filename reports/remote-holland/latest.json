@@ -1,217 +1,217 @@
 {
   "agent": "remote-holland-jobs",
-  "searchedAt": "2026-12-12T00:32:41.921Z",
+  "searchedAt": "2026-12-15T03:41:01.739Z",
   "query": "remote",
   "location": "Nederland",
   "indeedSearchUrl": "https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date",
   "sourcesUsed": [
     "jobicy:25",
     "remoteok:25",
-    "remotive:11",
+    "remotive:10",
     "indeed:search-link-only (no scrape key)"
   ],
   "errors": [],
   "jobCount": 25,
   "jobs": [
     {
-      "title": "Director of Self Serve",
-      "company": "Paddle",
-      "url": "https://jobicy.com/jobs/168526-director-of-self-serve-2",
-      "source": "jobicy",
-      "location": "Canada,  Ireland,  Netherlands,  Portugal,  UK,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Business Development Representative - Nordics",
-      "company": "Chainguard",
-      "url": "https://jobicy.com/jobs/168524-business-development-representative-nordics-3",
-      "source": "jobicy",
-      "location": "Denmark,  Netherlands,  Sweden,  UK",
-      "remoteHint": false
-    },
-    {
-      "title": "Customer Success Manager, Public Sector (German Speaking)",
-      "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
-      "company": "Panopto",
-      "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
-      "source": "jobicy",
-      "location": "EMEA",
-      "remoteHint": false
-    },
-    {
-      "title": "Growth Manager, GEO / AEO",
+      "title": "Product Manager - Administration & Governance",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/168506-growth-manager-geo-aeo",
+      "url": "https://jobicy.com/jobs/168900-product-manager-administration-governance",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Senior Manager, Demand Generation",
-      "company": "Lifted",
-      "url": "https://jobicy.com/jobs/168505-senior-manager-demand-generation",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Carrot",
-      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "Legal Operations Specialist",
+      "title": "Software Engineer - AI Tooling Infrastructure",
       "company": "Supabase",
-      "url": "https://jobicy.com/jobs/168503-legal-operations-specialist",
+      "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Addiction Therapist (LPC or LCSW + LCDC in Pennsylvania)",
-      "company": "Sunflower Sober",
-      "url": "https://jobicy.com/jobs/168502-addiction-therapist-lpc-or-lcsw-lcdc-in-pennsylvania",
+      "title": "Software Engineer - Turso",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Senior Manager, Content & Brand",
-      "company": "Lifted",
-      "url": "https://jobicy.com/jobs/168500-senior-manager-content-brand",
+      "title": "Head of New Media",
+      "company": "Supabase",
+      "url": "https://jobicy.com/jobs/168872-head-of-new-media",
       "source": "jobicy",
       "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "People Systems & Payroll Analyst",
-      "company": "Carrot",
-      "url": "https://jobicy.com/jobs/168499-people-systems-payroll-analyst",
+      "title": "Field Technical Lead – Data Center Deployments",
+      "company": "Nebius",
+      "url": "https://jobicy.com/jobs/168868-field-technical-lead-data-center-deployments-3",
       "source": "jobicy",
-      "location": "Anywhere",
+      "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Senior Director, Emergency Cash Fundraising and GTM",
-      "company": "GiveDirectly",
-      "url": "https://jobicy.com/jobs/168498-senior-director-emergency-cash-fundraising-and-gtm",
+      "title": "Manager of Implementations, High Touch - EMEA",
+      "company": "Ashby",
+      "url": "https://jobicy.com/jobs/168866-manager-of-implementations-high-touch-emea-2",
       "source": "jobicy",
-      "location": "Anywhere",
+      "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Financial Data Sales Associate, EMEA",
-      "company": "Databento",
-      "url": "https://jobicy.com/jobs/168497-financial-data-sales-associate-emea",
+      "title": "Detection & Response Engineer",
+      "company": "Nebius",
+      "url": "https://jobicy.com/jobs/168865-detection-response-engineer-3",
       "source": "jobicy",
-      "location": "Anywhere",
+      "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Early Childhood Math Teacher (PT)",
-      "company": "Think Academy US",
-      "url": "https://jobicy.com/jobs/168496-early-childhood-math-teacher-pt",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "Strategic Account Executive - Netherlands",
-      "company": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/168490-strategic-account-executive-netherlands-2",
+      "title": "Community Manager",
+      "company": "OKX",
+      "url": "https://jobicy.com/jobs/168861-community-manager-2",
       "source": "jobicy",
       "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "Production Manager (English Speaking)",
-      "company": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/168488-production-manager-english-speaking",
-      "source": "jobicy",
-      "location": "Canada,  Germany,  Netherlands,  Poland,  Spain,  Sweden,  UK,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "SEO & AI Search Specialist",
-      "company": "saas.group",
-      "url": "https://jobicy.com/jobs/168487-seo-ai-search-specialist",
+      "title": "Data Center - Supply Chain Manager (EMEA)",
+      "company": "Nebius",
+      "url": "https://jobicy.com/jobs/168860-data-center-supply-chain-manager-emea-3",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
-      "company": "Lemonade",
-      "url": "https://jobicy.com/jobs/168468-claims-experience-advocate-french-market-netherlands-or-france-remote-2",
+      "title": "Head of Risk",
+      "company": "Keyrock",
+      "url": "https://jobicy.com/jobs/162076-head-of-risk",
+      "source": "jobicy",
+      "location": "Belgium,  France,  Germany,  Netherlands,  Poland,  Portugal,  Spain,  Switzerland,  UK",
+      "remoteHint": false
+    },
+    {
+      "title": "Frontend Software Engineer",
+      "company": "Wayflyer",
+      "url": "https://jobicy.com/jobs/161933-frontend-software-engineer",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Full Stack Software Engineer",
+      "company": "Wayflyer",
+      "url": "https://jobicy.com/jobs/161930-full-stack-software-engineer-3",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Backend Software Engineer",
+      "company": "Wayflyer",
+      "url": "https://jobicy.com/jobs/161926-backend-software-engineer-3",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Enterprise Sales Executive, AI Solutions",
+      "company": "Toptal",
+      "url": "https://jobicy.com/jobs/161750-enterprise-sales-executive-ai-solutions-2",
+      "source": "jobicy",
+      "location": "LATAM,  Canada,  Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Account Manager",
+      "company": "Cloudbeds",
+      "url": "https://jobicy.com/jobs/161748-account-manager-18",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "(Senior) Product Marketing Manager (m/f/d)",
+      "company": "Kayzen",
+      "url": "https://jobicy.com/jobs/161762-senior-product-marketing-manager-m-f-d",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Research Scientist - Generative Audio",
+      "company": "Spotify",
+      "url": "https://jobicy.com/jobs/155214-research-scientist-generative-audio",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Compliance Manager, Derivatives Trade Reporting",
+      "company": "OKX",
+      "url": "https://jobicy.com/jobs/161720-senior-compliance-manager-derivatives-trade-reporting",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Solutions Architect - NL",
+      "company": "GitLab",
+      "url": "https://jobicy.com/jobs/168842-solutions-architect-nl",
+      "source": "jobicy",
+      "location": "Netherlands",
+      "remoteHint": false
+    },
+    {
+      "title": "Associate Account Manager",
+      "company": "Rain",
+      "url": "https://jobicy.com/jobs/168814-associate-account-manager-3",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Commercial Account Executive, Belux",
+      "company": "GitLab",
+      "url": "https://jobicy.com/jobs/168812-commercial-account-executive-belux",
       "source": "jobicy",
       "location": "France,  Netherlands",
-      "remoteHint": true
+      "remoteHint": false
     },
     {
-      "title": "Mid/Senior Backend Engineer (Banking)",
+      "title": "Senior Staff Engineer - Business Spend",
+      "company": "Pleo",
+      "url": "https://jobicy.com/jobs/168774-senior-staff-engineer-business-spend",
+      "source": "jobicy",
+      "location": "Denmark,  Netherlands,  Portugal,  Spain,  UK",
+      "remoteHint": false
+    },
+    {
+      "title": "Head of Security Engineering",
       "company": "Solidgate",
-      "url": "https://jobicy.com/jobs/168467-mid-senior-backend-engineer-banking",
+      "url": "https://jobicy.com/jobs/168742-head-of-security-engineering-2",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Staff Product Manager, Mobile",
-      "company": "Stripe",
-      "url": "https://jobicy.com/jobs/168466-staff-product-manager-mobile-2",
-      "source": "jobicy",
-      "location": "EMEA,  Canada,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Global Employer Brand Manager",
+      "title": "Global Recruiter",
       "company": "Solidgate",
-      "url": "https://jobicy.com/jobs/168462-global-employer-brand-manager",
+      "url": "https://jobicy.com/jobs/168738-global-recruiter-2",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Director of Sales",
-      "company": "RootstockLabs Ltd.",
-      "url": "https://jobicy.com/jobs/168410-director-of-sales-3",
-      "source": "jobicy",
-      "location": "LATAM,  Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Capital Formation Manager",
-      "company": "RootstockLabs Ltd.",
-      "url": "https://jobicy.com/jobs/168403-capital-formation-manager",
-      "source": "jobicy",
-      "location": "LATAM,  Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Community Intern (Reedsy Learning)",
-      "company": "Reedsy",
-      "url": "https://jobicy.com/jobs/161092-community-intern-reedsy-learning",
-      "source": "jobicy",
-      "location": "Canada,  France,  Netherlands,  Spain,  UK,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Quality Assurance Engineer - Remote Europe",
-      "company": "Reedsy",
-      "url": "https://jobicy.com/jobs/161089-quality-assurance-engineer-remote-europe",
+      "title": "Middle/Senior Recruiter",
+      "company": "Solidgate",
+      "url": "https://jobicy.com/jobs/168734-middle-senior-recruiter",
       "source": "jobicy",
       "location": "Europe",
-      "remoteHint": true
+      "remoteHint": false
     }
   ],
   "summary": "Collected 25 remote/Holland-oriented listings (Jobicy NL feed + public boards). Open Indeed for more: https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date"
