@@ -1,158 +1,158 @@
 # Remote jobs — Netherlands
 
 **Query:** `remote` · **Location:** `Nederland`
-**Updated:** 2026-12-18T13:55:36.574Z · **Jobs:** 25
+**Updated:** 2026-12-21T16:53:40.799Z · **Jobs:** 25
 
 **Indeed (live search):** https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date
 
-**Sources:** jobicy:25, remoteok:25, remotive:11, indeed:search-link-only (no scrape key)
+**Sources:** jobicy:25, remoteok:25, remotive:12, indeed:search-link-only (no scrape key)
 
-## 1. Recruiter, Sales (EMEA) - German Speaking
-- **Company:** GitLab
-- **Location:** Ireland,  Netherlands,  UK
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169738-recruiter-sales-emea-german-speaking
-
-## 2. Counsel, Senior Compliance Specialist
-- **Company:** GitLab
-- **Location:** Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169736-counsel-senior-compliance-specialist
-
-## 3. Account Executive, Netherlands Public Sector
-- **Company:** GitLab
-- **Location:** Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169732-account-executive-netherlands-public-sector
-
-## 4. Mid-Market Customer Success Manager - EMEA (German speaking)
-- **Company:** Ashby
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162981-mid-market-customer-success-manager-emea-german-speaking
-
-## 5. Platform Engineer - Compute
-- **Company:** Supabase
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162979-platform-engineer-compute
-
-## 6. Staff Machine Learning Engineer, Ads Foundational Representations
-- **Company:** Reddit
-- **Location:** Netherlands,  UK
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162990-staff-machine-learning-engineer-ads-foundational-representations-2
-
-## 7. Senior Technical Program Manager I
-- **Company:** Axon
-- **Location:** Germany,  Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162830-senior-technical-program-manager-i
-
-## 8. SDR Manager International
-- **Company:** Tremendous
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162794-sdr-manager-international
-
-## 9. Field Deployment Engineer, Northern Europe
-- **Company:** Axon
-- **Location:** Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162787-field-deployment-engineer-northern-europe
-
-## 10. Regional Support Manager, Northern Europe
-- **Company:** Axon
-- **Location:** Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162804-regional-support-manager-northern-europe
-
-## 11. AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)
-- **Company:** Udacity
-- **Location:** APAC,  EMEA,  Canada,  Europe,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones
-
-## 12. SVP, Product
-- **Company:** Toptal
-- **Location:** Canada,  Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/153312-svp-product
-
-## 13. Chief Technology Officer
-- **Company:** Toptal
-- **Location:** LATAM,  Canada,  Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/153308-chief-technology-officer-3
-
-## 14. Engineering Manager - EU
-- **Company:** Ashby
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/150687-engineering-manager-eu
-
-## 15. Part-time Virtual Travel Assistant (Kri)
-- **Company:** The Flex
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/150700-part-time-virtual-travel-assistant-kri
-
-## 16. Part-Time Virtual Travel Assistant & Affiliate Recruiter Management (A)
-- **Company:** The Flex
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/150697-part-time-virtual-travel-assistant-affiliate-recruiter-management-a
-
-## 17. Mid Market Account Executive - EMEA (French Speaking)
-- **Company:** Ashby
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/150688-mid-market-account-executive-emea-french-speaking
-
-## 18. Sales Account Executive -Public Sector
-- **Company:** Zscaler
-- **Location:** Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169648-sales-account-executive-public-sector-2
-
-## 19. Data Engineer
-- **Company:** Elevenlabs
-- **Location:** Bulgaria,  France,  Hungary,  Italy,  Netherlands,  Poland,  Spain,  UK
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169638-data-engineer-8
-
-## 20. People Technology Analyst | Spain | Remote
+## 1. Senior Observability Architect | Netherlands | Remote
 - **Company:** Grafana Labs
-- **Location:** Europe
+- **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169581-people-technology-analyst-spain-remote
+- **URL:** https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote
 
-## 21. Junior Enterprise Account Manager
+## 2. Senior Accounting Manager (M&A or PMI experiences)
 - **Company:** saas.group
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169568-junior-enterprise-account-manager
+- **URL:** https://jobicy.com/jobs/170259-senior-accounting-manager-m-a-or-pmi-experiences
 
-## 22. Payment Performance Lead
-- **Company:** Solidgate
+## 3. Sales Development Representative (SDR)
+- **Company:** saas.group
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170251-sales-development-representative-sdr-5
+
+## 4. New Business Account Executive - Nordics
+- **Company:** GitLab
+- **Location:** Netherlands,  Sweden,  UK
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/163526-new-business-account-executive-nordics
+
+## 5. Senior Accountant
+- **Company:** saas.group
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169561-payment-performance-lead
+- **URL:** https://jobicy.com/jobs/163521-senior-accountant-13
 
-## 23. Sr. Product Manager
-- **Company:** Contentstack
-- **Location:** Europe,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/169560-sr-product-manager-3
-
-## 24. VP, Sales EMEA
-- **Company:** StackAdapt
+## 6. Senior Counsel, Privacy & AI (EU/UK)
+- **Company:** hims &#038; hers
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162715-vp-sales-emea
+- **URL:** https://jobicy.com/jobs/163442-senior-counsel-privacy-ai-eu-uk
 
-## 25. Senior Systems Administrator
-- **Company:** Consensys
+## 7. SAR Image Annotation Consultant
+- **Company:** ICEYE
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/163438-sar-image-annotation-consultant
+
+## 8. Developer Support Engineer
+- **Company:** RevenueCat
+- **Location:** APAC,  EMEA,  LATAM,  Canada,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/163453-developer-support-engineer-2
+
+## 9. Manager, Legal Programs, Privacy & AI (EU/UK)
+- **Company:** hims &#038; hers
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/163445-manager-legal-programs-privacy-ai-eu-uk
+
+## 10. Head of Sales
+- **Company:** RevenueCat
 - **Location:** EMEA,  LATAM,  Canada,  USA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162679-senior-systems-administrator-2
+- **URL:** https://jobicy.com/jobs/156020-head-of-sales-2
+
+## 11. Account Director
+- **Company:** Superside
+- **Location:** Anywhere
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/151032-account-director
+
+## 12. Ads Quality Rater - Dutch (Netherlands)
+- **Company:** Welo Global
+- **Location:** Netherlands
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/153570-ads-quality-rater-dutch-netherlands
+
+## 13. Conceptual Copywriter
+- **Company:** Superside
+- **Location:** Anywhere
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/153612-conceptual-copywriter
+
+## 14. Senior Engineering Manager
+- **Company:** FirstPrinciples
+- **Location:** Anywhere
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170195-senior-engineering-manager-4
+
+## 15. Senior Data Scientist / ML Engineer
+- **Company:** Cloudbeds
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer
+
+## 16. Senior Accounting Specialist, Onboarding
+- **Company:** Cloudbeds
+- **Location:** LATAM,  Canada,  Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding
+
+## 17. Manager, HRBP
+- **Company:** Cloudbeds
+- **Location:** Canada,  Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170164-manager-hrbp
+
+## 18. Full-Stack Engineer - Creative Agents
+- **Company:** Elevenlabs
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2
+
+## 19. Manager, Global Talent Acquisition
+- **Company:** Cloudbeds
+- **Location:** Canada,  Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170158-manager-global-talent-acquisition-2
+
+## 20. Full-Stack Engineer (Backend Leaning) - Payments Engineering
+- **Company:** Elevenlabs
+- **Location:** Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2
+
+## 21. Senior Software Engineer, DOM LWS
+- **Company:** Mozilla
+- **Location:** Netherlands
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170149-senior-software-engineer-dom-lws
+
+## 22. Ecosystem Sales Manager - Benelux
+- **Company:** GitLab
+- **Location:** Netherlands
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170145-ecosystem-sales-manager-benelux
+
+## 23. Principal Software Architect
+- **Company:** Testlio
+- **Location:** EMEA,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170135-principal-software-architect-3
+
+## 24. Manager of Mid-Market Customer Success - EMEA
+- **Company:** Ashby
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170134-manager-of-mid-market-customer-success-emea
+
+## 25. Full-Stack Engineer (Backend Leaning) - Platform Engineering
+- **Company:** Elevenlabs
+- **Location:** Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2
