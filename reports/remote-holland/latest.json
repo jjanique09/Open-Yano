@@ -1,6 +1,6 @@
 {
   "agent": "remote-holland-jobs",
-  "searchedAt": "2026-12-23T14:54:54.139Z",
+  "searchedAt": "2026-12-25T14:48:36.694Z",
   "query": "remote",
   "location": "Nederland",
   "indeedSearchUrl": "https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date",
@@ -14,203 +14,203 @@
   "jobCount": 25,
   "jobs": [
     {
-      "title": "Process Automation Specialist",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/170812-process-automation-specialist",
+      "title": "Technical Program Manager",
+      "company": "Playson",
+      "url": "https://jobicy.com/jobs/171496-technical-program-manager-10",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Microsoft 365 Engineer",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/170808-microsoft-365-engineer-3",
+      "title": "Sr. Product Manager",
+      "company": "Model N",
+      "url": "https://jobicy.com/jobs/171491-sr-product-manager-4",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Lead Software Engineer (YDB Team)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/170804-lead-software-engineer-ydb-team",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Head of Mechanical Engineering EMEA",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/170800-head-of-mechanical-engineering-emea",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Head of Electrical Engineering EMEA",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/170796-head-of-electrical-engineering-emea",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Application Integration Developer",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/170786-application-integration-developer-3",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Sales Development Representative, Iberia",
-      "company": "Horizon3.ai",
-      "url": "https://jobicy.com/jobs/170725-sales-development-representative-iberia",
-      "source": "jobicy",
-      "location": "Netherlands",
-      "remoteHint": false
-    },
-    {
-      "title": "Principal Technical Marketing Engineer",
+      "title": "Sales Account Executive 2 - Enterprise",
       "company": "Zscaler",
-      "url": "https://jobicy.com/jobs/170559-principal-technical-marketing-engineer-2",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Instructional Designer, OSINT Training – TRM Academy",
-      "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/170418-instructional-designer-osint-training-trm-academy",
-      "source": "jobicy",
-      "location": "EMEA,  Argentina,  Brazil,  Canada,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Commercial Account Executive, Benelux",
-      "company": "GitLab",
-      "url": "https://jobicy.com/jobs/170399-commercial-account-executive-benelux-3",
+      "url": "https://jobicy.com/jobs/171488-sales-account-executive-2-enterprise-2",
       "source": "jobicy",
       "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "Sales Development Representative, META",
-      "company": "Horizon3.ai",
-      "url": "https://jobicy.com/jobs/170397-sales-development-representative-meta",
+      "title": "Regional Sales Director, Data Security - EMEA & APJ",
+      "company": "Zscaler",
+      "url": "https://jobicy.com/jobs/171486-regional-sales-director-data-security-emea-apj",
+      "source": "jobicy",
+      "location": "Netherlands,  UK",
+      "remoteHint": false
+    },
+    {
+      "title": "Principal AI Security Specialist, BeNeLux & Nordics",
+      "company": "Zscaler",
+      "url": "https://jobicy.com/jobs/171484-principal-ai-security-specialist-benelux-nordics-2",
       "source": "jobicy",
       "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "English to German Austria Medical Devices Linguist",
+      "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
       "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/162110-english-to-german-austria-medical-devices-linguist",
+      "url": "https://jobicy.com/jobs/171475-english-to-belarusian-review-lead-for-ui-marketing-product-content-2",
       "source": "jobicy",
-      "location": "Europe",
+      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",
       "remoteHint": false
     },
     {
-      "title": "Sales Manager, Mid-Market - EMEA",
-      "company": "Ashby",
-      "url": "https://jobicy.com/jobs/163681-sales-manager-mid-market-emea-2",
+      "title": "Senior Site Reliability Engineer - Public Cloud",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
       "source": "jobicy",
-      "location": "Europe",
+      "location": "EMEA,  LATAM,  Canada,  USA",
       "remoteHint": false
     },
     {
-      "title": "Senior Security Engineer - Corporate Security",
-      "company": "Ashby",
-      "url": "https://jobicy.com/jobs/163677-senior-security-engineer-corporate-security",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior Web Engineer - Subscriptions",
-      "company": "Spotify",
-      "url": "https://jobicy.com/jobs/156186-senior-web-engineer-subscriptions",
+      "title": "Senior Recruitment Analyst",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171459-senior-recruitment-analyst",
       "source": "jobicy",
       "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Graduate Customer Success Manager",
+      "title": "Engineering Manager - Distributed Systems, Python / Go",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/153669-graduate-customer-success-manager",
+      "url": "https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2",
       "source": "jobicy",
-      "location": "Anywhere",
+      "location": "EMEA,  LATAM,  Canada,  USA",
       "remoteHint": false
     },
     {
-      "title": "Global Financial Crime/Sanctions Legal Counsel",
-      "company": "Binance",
-      "url": "https://jobicy.com/jobs/153656-global-financial-crime-sanctions-legal-counsel",
+      "title": "Engineering Manager, Commercial Systems",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2",
       "source": "jobicy",
-      "location": "APAC,  Europe,  UAE",
+      "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Senior User Acquisition Manager, Paid Social Ads",
-      "company": "Ruby Labs",
-      "url": "https://jobicy.com/jobs/156150-senior-user-acquisition-manager-paid-social-ads",
+      "title": "Engineering Manager- Ceph & Distributed Storage",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3",
+      "source": "jobicy",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "EMEA Account Executive",
+      "company": "Deepgram",
+      "url": "https://jobicy.com/jobs/171450-emea-account-executive-2",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Manager, Training and Enablement",
+      "company": "Cloudbeds",
+      "url": "https://jobicy.com/jobs/171415-manager-training-and-enablement-3",
+      "source": "jobicy",
+      "location": "LATAM,  Canada,  Europe,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Account Executive - Outbound Partnership Integrations",
+      "company": "saas.group",
+      "url": "https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Engineering Director - Commercial Systems",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Staff Android Engineer",
+      "company": "AlphaSense",
+      "url": "https://jobicy.com/jobs/171303-staff-android-engineer-2",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Head of Product",
-      "company": "Dune",
-      "url": "https://jobicy.com/jobs/156144-head-of-product-2",
-      "source": "jobicy",
-      "location": "Europe,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Associate Linux Support Engineer",
+      "title": "Engineering Director - Business Data",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
+      "url": "https://jobicy.com/jobs/171301-engineering-director-business-data-2",
       "source": "jobicy",
-      "location": "Anywhere",
+      "location": "EMEA",
       "remoteHint": false
     },
     {
-      "title": "Software Engineer - Secure Container Images",
+      "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
       "company": "Canonical",
-      "url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
+      "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
       "source": "jobicy",
-      "location": "Anywhere",
+      "location": "APAC,  EMEA",
       "remoteHint": false
     },
     {
-      "title": "Finnish Tech Linguistic Tester",
-      "company": "Welo Global",
-      "url": "https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester",
-      "source": "jobicy",
-      "location": "Anywhere",
-      "remoteHint": false
-    },
-    {
-      "title": "Security Engineer",
-      "company": "Roboflow",
-      "url": "https://jobicy.com/jobs/153639-security-engineer-2",
-      "source": "jobicy",
-      "location": "Europe,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "User Acquisition Manager (Meta & SnapChat)",
-      "company": "Ruby Labs",
-      "url": "https://jobicy.com/jobs/150980-user-acquisition-manager-meta-snapchat",
-      "source": "jobicy",
-      "location": "Europe,  Türkiye",
-      "remoteHint": false
-    },
-    {
-      "title": "Backend Software Engineer",
-      "company": "Northflank",
-      "url": "https://jobicy.com/jobs/150975-backend-software-engineer-2",
+      "title": "LiveOps & Feature Economy Manager (all genders)",
+      "company": "JustPlay GmbH",
+      "url": "https://jobicy.com/jobs/171260-liveops-feature-economy-manager-all-genders",
       "source": "jobicy",
       "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Associate Product Manager",
+      "company": "AVIDA",
+      "url": "https://jobicy.com/jobs/171152-associate-product-manager",
+      "source": "jobicy",
+      "location": "Canada,  Europe,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Visual and Motion Designer",
+      "company": "Consensys",
+      "url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
+      "source": "jobicy",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Solutions Engineer",
+      "company": "Amplemarket",
+      "url": "https://jobicy.com/jobs/170985-solutions-engineer-8",
+      "source": "jobicy",
+      "location": "Europe,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
+      "company": "Freestar",
+      "url": "https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2",
+      "source": "jobicy",
+      "location": "EMEA,  LATAM",
+      "remoteHint": false
+    },
+    {
+      "title": "206840 - Data Architect-Snr",
+      "company": "Orion Innovation",
+      "url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
+      "source": "jobicy",
+      "location": "Anywhere",
+      "remoteHint": false
+    },
+    {
+      "title": "Head of Marketing Compliance",
+      "company": "OKX",
+      "url": "https://jobicy.com/jobs/170862-head-of-marketing-compliance-3",
+      "source": "jobicy",
+      "location": "EMEA",
       "remoteHint": false
     }
   ],

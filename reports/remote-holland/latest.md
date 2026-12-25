@@ -1,158 +1,158 @@
 # Remote jobs — Netherlands
 
 **Query:** `remote` · **Location:** `Nederland`
-**Updated:** 2026-12-23T14:54:54.139Z · **Jobs:** 25
+**Updated:** 2026-12-25T14:48:36.694Z · **Jobs:** 25
 
 **Indeed (live search):** https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date
 
 **Sources:** jobicy:25, remoteok:25, remotive:11, indeed:search-link-only (no scrape key)
 
-## 1. Process Automation Specialist
-- **Company:** Nebius
+## 1. Technical Program Manager
+- **Company:** Playson
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170812-process-automation-specialist
+- **URL:** https://jobicy.com/jobs/171496-technical-program-manager-10
 
-## 2. Microsoft 365 Engineer
-- **Company:** Nebius
+## 2. Sr. Product Manager
+- **Company:** Model N
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170808-microsoft-365-engineer-3
+- **URL:** https://jobicy.com/jobs/171491-sr-product-manager-4
 
-## 3. Lead Software Engineer (YDB Team)
-- **Company:** Nebius
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170804-lead-software-engineer-ydb-team
-
-## 4. Head of Mechanical Engineering EMEA
-- **Company:** Nebius
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170800-head-of-mechanical-engineering-emea
-
-## 5. Head of Electrical Engineering EMEA
-- **Company:** Nebius
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170796-head-of-electrical-engineering-emea
-
-## 6. Application Integration Developer
-- **Company:** Nebius
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170786-application-integration-developer-3
-
-## 7. Sales Development Representative, Iberia
-- **Company:** Horizon3.ai
-- **Location:** Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170725-sales-development-representative-iberia
-
-## 8. Principal Technical Marketing Engineer
+## 3. Sales Account Executive 2 - Enterprise
 - **Company:** Zscaler
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170559-principal-technical-marketing-engineer-2
-
-## 9. Instructional Designer, OSINT Training – TRM Academy
-- **Company:** TRM Labs
-- **Location:** EMEA,  Argentina,  Brazil,  Canada,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170418-instructional-designer-osint-training-trm-academy
-
-## 10. Commercial Account Executive, Benelux
-- **Company:** GitLab
 - **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170399-commercial-account-executive-benelux-3
+- **URL:** https://jobicy.com/jobs/171488-sales-account-executive-2-enterprise-2
 
-## 11. Sales Development Representative, META
-- **Company:** Horizon3.ai
+## 4. Regional Sales Director, Data Security - EMEA & APJ
+- **Company:** Zscaler
+- **Location:** Netherlands,  UK
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171486-regional-sales-director-data-security-emea-apj
+
+## 5. Principal AI Security Specialist, BeNeLux & Nordics
+- **Company:** Zscaler
 - **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170397-sales-development-representative-meta
+- **URL:** https://jobicy.com/jobs/171484-principal-ai-security-specialist-benelux-nordics-2
 
-## 12. English to German Austria Medical Devices Linguist
+## 6. English to Belarusian Review Lead for UI, Marketing & Product Content
 - **Company:** Welo Global
-- **Location:** Europe
+- **Location:** Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/162110-english-to-german-austria-medical-devices-linguist
+- **URL:** https://jobicy.com/jobs/171475-english-to-belarusian-review-lead-for-ui-marketing-product-content-2
 
-## 13. Sales Manager, Mid-Market - EMEA
-- **Company:** Ashby
-- **Location:** Europe
+## 7. Senior Site Reliability Engineer - Public Cloud
+- **Company:** Canonical
+- **Location:** EMEA,  LATAM,  Canada,  USA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/163681-sales-manager-mid-market-emea-2
+- **URL:** https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud
 
-## 14. Senior Security Engineer - Corporate Security
-- **Company:** Ashby
-- **Location:** Europe
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/163677-senior-security-engineer-corporate-security
-
-## 15. Senior Web Engineer - Subscriptions
-- **Company:** Spotify
+## 8. Senior Recruitment Analyst
+- **Company:** Canonical
 - **Location:** EMEA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/156186-senior-web-engineer-subscriptions
+- **URL:** https://jobicy.com/jobs/171459-senior-recruitment-analyst
 
-## 16. Graduate Customer Success Manager
+## 9. Engineering Manager - Distributed Systems, Python / Go
 - **Company:** Canonical
-- **Location:** Anywhere
+- **Location:** EMEA,  LATAM,  Canada,  USA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/153669-graduate-customer-success-manager
+- **URL:** https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2
 
-## 17. Global Financial Crime/Sanctions Legal Counsel
-- **Company:** Binance
-- **Location:** APAC,  Europe,  UAE
+## 10. Engineering Manager, Commercial Systems
+- **Company:** Canonical
+- **Location:** EMEA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/153656-global-financial-crime-sanctions-legal-counsel
+- **URL:** https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2
 
-## 18. Senior User Acquisition Manager, Paid Social Ads
-- **Company:** Ruby Labs
+## 11. Engineering Manager- Ceph & Distributed Storage
+- **Company:** Canonical
+- **Location:** EMEA,  LATAM,  Canada,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3
+
+## 12. EMEA Account Executive
+- **Company:** Deepgram
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171450-emea-account-executive-2
+
+## 13. Manager, Training and Enablement
+- **Company:** Cloudbeds
+- **Location:** LATAM,  Canada,  Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171415-manager-training-and-enablement-3
+
+## 14. Account Executive - Outbound Partnership Integrations
+- **Company:** saas.group
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations
+
+## 15. Engineering Director - Commercial Systems
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2
+
+## 16. Staff Android Engineer
+- **Company:** AlphaSense
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/156150-senior-user-acquisition-manager-paid-social-ads
+- **URL:** https://jobicy.com/jobs/171303-staff-android-engineer-2
 
-## 19. Head of Product
-- **Company:** Dune
-- **Location:** Europe,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/156144-head-of-product-2
-
-## 20. Associate Linux Support Engineer
+## 17. Engineering Director - Business Data
 - **Company:** Canonical
-- **Location:** Anywhere
+- **Location:** EMEA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/151014-associate-linux-support-engineer
+- **URL:** https://jobicy.com/jobs/171301-engineering-director-business-data-2
 
-## 21. Software Engineer - Secure Container Images
+## 18. C++/Rust Graphics and Windowing System Software Engineer - Mir
 - **Company:** Canonical
-- **Location:** Anywhere
+- **Location:** APAC,  EMEA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/150994-software-engineer-secure-container-images
+- **URL:** https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2
 
-## 22. Finnish Tech Linguistic Tester
-- **Company:** Welo Global
-- **Location:** Anywhere
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester
-
-## 23. Security Engineer
-- **Company:** Roboflow
-- **Location:** Europe,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/153639-security-engineer-2
-
-## 24. User Acquisition Manager (Meta & SnapChat)
-- **Company:** Ruby Labs
-- **Location:** Europe,  Türkiye
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/150980-user-acquisition-manager-meta-snapchat
-
-## 25. Backend Software Engineer
-- **Company:** Northflank
+## 19. LiveOps & Feature Economy Manager (all genders)
+- **Company:** JustPlay GmbH
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/150975-backend-software-engineer-2
+- **URL:** https://jobicy.com/jobs/171260-liveops-feature-economy-manager-all-genders
+
+## 20. Associate Product Manager
+- **Company:** AVIDA
+- **Location:** Canada,  Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171152-associate-product-manager
+
+## 21. Visual and Motion Designer
+- **Company:** Consensys
+- **Location:** EMEA,  LATAM,  Canada,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171036-visual-and-motion-designer
+
+## 22. Solutions Engineer
+- **Company:** Amplemarket
+- **Location:** Europe,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170985-solutions-engineer-8
+
+## 23. Associate Publisher Support Manager (EMEA or LATAM only)
+- **Company:** Freestar
+- **Location:** EMEA,  LATAM
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2
+
+## 24. 206840 - Data Architect-Snr
+- **Company:** Orion Innovation
+- **Location:** Anywhere
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170902-206840-data-architect-snr
+
+## 25. Head of Marketing Compliance
+- **Company:** OKX
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/170862-head-of-marketing-compliance-3
