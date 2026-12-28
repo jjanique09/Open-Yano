@@ -1,158 +1,158 @@
 # Remote jobs — Netherlands
 
 **Query:** `remote` · **Location:** `Nederland`
-**Updated:** 2026-12-25T14:48:36.694Z · **Jobs:** 25
+**Updated:** 2026-12-28T17:52:16.909Z · **Jobs:** 25
 
 **Indeed (live search):** https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date
 
-**Sources:** jobicy:25, remoteok:25, remotive:11, indeed:search-link-only (no scrape key)
+**Sources:** jobicy:25, remoteok:25, remotive:10, indeed:search-link-only (no scrape key)
 
-## 1. Technical Program Manager
-- **Company:** Playson
+## 1. Platform Engineer - Database
+- **Company:** Supabase
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/172421-platform-engineer-database-2
+
+## 2. Database Support Engineer (EMEA)
+- **Company:** Supabase
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/172418-database-support-engineer-emea-2
+
+## 3. Background Investigator
+- **Company:** CertiK
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171496-technical-program-manager-10
+- **URL:** https://jobicy.com/jobs/172414-background-investigator-3
 
-## 2. Sr. Product Manager
-- **Company:** Model N
+## 4. Executive Search Lead - Technology
+- **Company:** Canonical
+- **Location:** EMEA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/172410-executive-search-lead-technology-2
+
+## 5. Engineering Manager - Ubuntu Core
+- **Company:** Canonical
+- **Location:** EMEA,  LATAM,  Canada,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2
+
+## 6. Account Executive
+- **Company:** Enode
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171491-sr-product-manager-4
+- **URL:** https://jobicy.com/jobs/172365-account-executive-53
 
-## 3. Sales Account Executive 2 - Enterprise
-- **Company:** Zscaler
-- **Location:** Netherlands
+## 7. Enterprise Account Executive - DACH
+- **Company:** Ashby
+- **Location:** Austria,  Belgium,  Czechia,  France,  Germany,  Hungary,  Ireland,  Netherlands,  Poland,  Spain,  UK
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171488-sales-account-executive-2-enterprise-2
+- **URL:** https://jobicy.com/jobs/172363-enterprise-account-executive-dach-13
 
-## 4. Regional Sales Director, Data Security - EMEA & APJ
-- **Company:** Zscaler
-- **Location:** Netherlands,  UK
+## 8. Senior Hypervisor Engineer
+- **Company:** Nebius
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171486-regional-sales-director-data-security-emea-apj
+- **URL:** https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3
 
-## 5. Principal AI Security Specialist, BeNeLux & Nordics
-- **Company:** Zscaler
-- **Location:** Netherlands
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171484-principal-ai-security-specialist-benelux-nordics-2
-
-## 6. English to Belarusian Review Lead for UI, Marketing & Product Content
-- **Company:** Welo Global
-- **Location:** Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171475-english-to-belarusian-review-lead-for-ui-marketing-product-content-2
-
-## 7. Senior Site Reliability Engineer - Public Cloud
-- **Company:** Canonical
-- **Location:** EMEA,  LATAM,  Canada,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud
-
-## 8. Senior Recruitment Analyst
-- **Company:** Canonical
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171459-senior-recruitment-analyst
-
-## 9. Engineering Manager - Distributed Systems, Python / Go
-- **Company:** Canonical
-- **Location:** EMEA,  LATAM,  Canada,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2
-
-## 10. Engineering Manager, Commercial Systems
-- **Company:** Canonical
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2
-
-## 11. Engineering Manager- Ceph & Distributed Storage
-- **Company:** Canonical
-- **Location:** EMEA,  LATAM,  Canada,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3
-
-## 12. EMEA Account Executive
-- **Company:** Deepgram
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171450-emea-account-executive-2
-
-## 13. Manager, Training and Enablement
+## 9. Staff Software Engineer - Revenue Intelligence
 - **Company:** Cloudbeds
-- **Location:** LATAM,  Canada,  Europe,  USA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171415-manager-training-and-enablement-3
-
-## 14. Account Executive - Outbound Partnership Integrations
-- **Company:** saas.group
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations
-
-## 15. Engineering Director - Commercial Systems
-- **Company:** Canonical
-- **Location:** EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2
-
-## 16. Staff Android Engineer
-- **Company:** AlphaSense
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171303-staff-android-engineer-2
+- **URL:** https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2
 
-## 17. Engineering Director - Business Data
-- **Company:** Canonical
-- **Location:** EMEA
+## 10. Strategic Account Executive Netherlands
+- **Company:** GitLab
+- **Location:** Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171301-engineering-director-business-data-2
+- **URL:** https://jobicy.com/jobs/172124-strategic-account-executive-netherlands-3
 
-## 18. C++/Rust Graphics and Windowing System Software Engineer - Mir
-- **Company:** Canonical
-- **Location:** APAC,  EMEA
-- **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2
-
-## 19. LiveOps & Feature Economy Manager (all genders)
-- **Company:** JustPlay GmbH
+## 11. Community Field Strategist - Ireland
+- **Company:** Huntress
 - **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171260-liveops-feature-economy-manager-all-genders
+- **URL:** https://jobicy.com/jobs/172107-community-field-strategist-ireland-3
 
-## 20. Associate Product Manager
-- **Company:** AVIDA
-- **Location:** Canada,  Europe,  USA
+## 12. Claims Experience Advocate, French Market (Netherlands or France remote)
+- **Company:** Lemonade
+- **Location:** France,  Netherlands
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171152-associate-product-manager
+- **URL:** https://jobicy.com/jobs/172094-claims-experience-advocate-french-market-netherlands-or-france-remote-6
 
-## 21. Visual and Motion Designer
-- **Company:** Consensys
-- **Location:** EMEA,  LATAM,  Canada,  USA
+## 13. Senior Product Manager, Fulfilment
+- **Company:** Nivoda
+- **Location:** Netherlands,  UK,  USA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/171036-visual-and-motion-designer
+- **URL:** https://jobicy.com/jobs/172064-senior-product-manager-fulfilment-2
 
-## 22. Solutions Engineer
-- **Company:** Amplemarket
+## 14. Infrastructure Security Engineer
+- **Company:** Elevenlabs
+- **Location:** Belgium,  Bulgaria,  Croatia,  Czechia,  Denmark,  Hungary,  Ireland,  Italy,  Netherlands,  Poland,  Portugal,  Spain,  Sweden,  UK
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/172058-infrastructure-security-engineer-2
+
+## 15. Full-Stack Engineer
+- **Company:** Elevenlabs
+- **Location:** Bulgaria,  Germany,  Ireland,  Netherlands,  Spain,  UK,  USA
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/172057-full-stack-engineer-15
+
+## 16. Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)
+- **Company:** Docplanner
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe
+
+## 17. Technical Project Manager (Major Maintenances)
+- **Company:** Nebius
+- **Location:** Europe,  Israel
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171970-technical-project-manager-major-maintenances
+
+## 18. Technical Project Manager (Hardware)
+- **Company:** Nebius
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171969-technical-project-manager-hardware-2
+
+## 19. Technical Program Manager - IP Backbone
+- **Company:** Nebius
 - **Location:** Europe,  USA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170985-solutions-engineer-8
+- **URL:** https://jobicy.com/jobs/171967-technical-program-manager-ip-backbone-2
 
-## 23. Associate Publisher Support Manager (EMEA or LATAM only)
-- **Company:** Freestar
-- **Location:** EMEA,  LATAM
+## 20. Technical Program Manager, Data Centers
+- **Company:** Nebius
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2
+- **URL:** https://jobicy.com/jobs/171966-technical-program-manager-data-centers-3
 
-## 24. 206840 - Data Architect-Snr
-- **Company:** Orion Innovation
-- **Location:** Anywhere
+## 21. System Engineer (Token Factory)
+- **Company:** Nebius
+- **Location:** Europe,  USA
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170902-206840-data-architect-snr
+- **URL:** https://jobicy.com/jobs/171965-system-engineer-token-factory-2
 
-## 25. Head of Marketing Compliance
-- **Company:** OKX
-- **Location:** EMEA
+## 22. Software Engineer in Network Infrastructure
+- **Company:** Nebius
+- **Location:** Europe
 - **Source:** jobicy
-- **URL:** https://jobicy.com/jobs/170862-head-of-marketing-compliance-3
+- **URL:** https://jobicy.com/jobs/171964-software-engineer-in-network-infrastructure-3
+
+## 23. Site Selection Manager, EMEA
+- **Company:** Nebius
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171963-site-selection-manager-emea
+
+## 24. Site Reliability Engineer in Network Infrastructure
+- **Company:** Nebius
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171914-site-reliability-engineer-in-network-infrastructure-3
+
+## 25. Site Reliability Engineer - GPU Cluster Qualification & Performance
+- **Company:** Nebius
+- **Location:** Europe
+- **Source:** jobicy
+- **URL:** https://jobicy.com/jobs/171913-site-reliability-engineer-gpu-cluster-qualification-performance
