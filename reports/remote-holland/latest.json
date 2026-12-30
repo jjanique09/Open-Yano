@@ -1,6 +1,6 @@
 {
   "agent": "remote-holland-jobs",
-  "searchedAt": "2026-12-28T17:52:16.909Z",
+  "searchedAt": "2026-12-30T15:13:40.017Z",
   "query": "remote",
   "location": "Nederland",
   "indeedSearchUrl": "https://nl.indeed.com/jobs?q=remote&l=Nederland&sort=date",
@@ -14,201 +14,201 @@
   "jobCount": 25,
   "jobs": [
     {
-      "title": "Platform Engineer - Database",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
+      "title": "Software Engineer II, Risk Engineering",
+      "company": "Flex",
+      "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
       "source": "jobicy",
-      "location": "EMEA",
+      "location": "Anywhere",
       "remoteHint": false
     },
     {
-      "title": "Database Support Engineer (EMEA)",
-      "company": "Supabase",
-      "url": "https://jobicy.com/jobs/172418-database-support-engineer-emea-2",
+      "title": "Staff Platform Engineer - EU",
+      "company": "Ashby",
+      "url": "https://jobicy.com/jobs/173443-staff-platform-engineer-eu-2",
       "source": "jobicy",
-      "location": "EMEA",
+      "location": "Austria,  Croatia,  Denmark,  Estonia,  France,  Germany,  Hungary,  Ireland,  Italy,  Netherlands,  Norway,  Portugal,  Romania,  Spain,  Sweden,  Switzerland",
       "remoteHint": false
     },
     {
-      "title": "Background Investigator",
-      "company": "CertiK",
-      "url": "https://jobicy.com/jobs/172414-background-investigator-3",
+      "title": "Staff Software Engineer, Product Engineering - EU",
+      "company": "Ashby",
+      "url": "https://jobicy.com/jobs/173437-staff-software-engineer-product-engineering-eu-3",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Executive Search Lead - Technology",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/172410-executive-search-lead-technology-2",
+      "title": "Senior Software Engineer, Product Engineering - EU",
+      "company": "Ashby",
+      "url": "https://jobicy.com/jobs/173435-senior-software-engineer-product-engineering-eu-3",
       "source": "jobicy",
-      "location": "EMEA",
+      "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Engineering Manager - Ubuntu Core",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2",
+      "title": "English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/173413-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content",
+      "source": "jobicy",
+      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Application Security Engineer",
+      "company": "Nebius",
+      "url": "https://jobicy.com/jobs/173402-senior-application-security-engineer-2",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Project Development Manager- Data Centers, EMEA",
+      "company": "Nebius",
+      "url": "https://jobicy.com/jobs/173399-project-development-manager-data-centers-emea",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Web3 Licensing and Regulatory Compliance Specialist",
+      "company": "CertiK",
+      "url": "https://jobicy.com/jobs/173367-web3-licensing-and-regulatory-compliance-specialist",
+      "source": "jobicy",
+      "location": "Europe,  UAE",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Data Scientist, Product",
+      "company": "RevenueCat",
+      "url": "https://jobicy.com/jobs/173365-senior-data-scientist-product",
       "source": "jobicy",
       "location": "EMEA,  LATAM,  Canada,  USA",
       "remoteHint": false
     },
     {
-      "title": "Account Executive",
-      "company": "Enode",
-      "url": "https://jobicy.com/jobs/172365-account-executive-53",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Enterprise Account Executive - DACH",
-      "company": "Ashby",
-      "url": "https://jobicy.com/jobs/172363-enterprise-account-executive-dach-13",
-      "source": "jobicy",
-      "location": "Austria,  Belgium,  Czechia,  France,  Germany,  Hungary,  Ireland,  Netherlands,  Poland,  Spain,  UK",
-      "remoteHint": false
-    },
-    {
-      "title": "Senior Hypervisor Engineer",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Staff Software Engineer - Revenue Intelligence",
-      "company": "Cloudbeds",
-      "url": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Strategic Account Executive Netherlands",
-      "company": "GitLab",
-      "url": "https://jobicy.com/jobs/172124-strategic-account-executive-netherlands-3",
+      "title": "Enterprise Account Executive, Benelux",
+      "company": "Kong Inc.",
+      "url": "https://jobicy.com/jobs/173347-enterprise-account-executive-benelux-5",
       "source": "jobicy",
       "location": "Netherlands",
       "remoteHint": false
     },
     {
-      "title": "Community Field Strategist - Ireland",
-      "company": "Huntress",
-      "url": "https://jobicy.com/jobs/172107-community-field-strategist-ireland-3",
+      "title": "Business Intelligence Data Architect",
+      "company": "Contentstack",
+      "url": "https://jobicy.com/jobs/173343-business-intelligence-data-architect",
       "source": "jobicy",
-      "location": "Europe",
+      "location": "Netherlands,  Portugal",
       "remoteHint": false
     },
     {
-      "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
-      "company": "Lemonade",
-      "url": "https://jobicy.com/jobs/172094-claims-experience-advocate-french-market-netherlands-or-france-remote-6",
+      "title": "LLM Engineer — Post-Training (Remote - Netherlands)",
+      "company": "EverAI",
+      "url": "https://jobicy.com/jobs/173319-llm-engineer-post-training-remote-netherlands-2",
       "source": "jobicy",
-      "location": "France,  Netherlands",
+      "location": "Netherlands,  Portugal",
       "remoteHint": true
     },
     {
-      "title": "Senior Product Manager, Fulfilment",
-      "company": "Nivoda",
-      "url": "https://jobicy.com/jobs/172064-senior-product-manager-fulfilment-2",
+      "title": "Senior Product Manager, Panel (Remote, EU/UK)",
+      "company": "Maze",
+      "url": "https://jobicy.com/jobs/173312-senior-product-manager-panel-remote-eu-uk-2",
       "source": "jobicy",
-      "location": "Netherlands,  UK,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Infrastructure Security Engineer",
-      "company": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/172058-infrastructure-security-engineer-2",
-      "source": "jobicy",
-      "location": "Belgium,  Bulgaria,  Croatia,  Czechia,  Denmark,  Hungary,  Ireland,  Italy,  Netherlands,  Poland,  Portugal,  Spain,  Sweden,  UK",
-      "remoteHint": false
-    },
-    {
-      "title": "Full-Stack Engineer",
-      "company": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
-      "source": "jobicy",
-      "location": "Bulgaria,  Germany,  Ireland,  Netherlands,  Spain,  UK,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)",
-      "company": "Docplanner",
-      "url": "https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe",
-      "source": "jobicy",
-      "location": "Europe",
+      "location": "Ireland,  Netherlands,  Portugal,  Spain,  UK",
       "remoteHint": true
     },
     {
-      "title": "Technical Project Manager (Major Maintenances)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171970-technical-project-manager-major-maintenances",
+      "title": "Senior Full Stack Product Engineer (TypeScript)",
+      "company": "Maze",
+      "url": "https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2",
       "source": "jobicy",
-      "location": "Europe,  Israel",
+      "location": "Canada,  Netherlands,  Portugal,  Spain,  UK",
       "remoteHint": false
     },
     {
-      "title": "Technical Project Manager (Hardware)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171969-technical-project-manager-hardware-2",
+      "title": "Head of Tax Information Reporting",
+      "company": "OKX",
+      "url": "https://jobicy.com/jobs/173298-head-of-tax-information-reporting-2",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior People Business Partner",
+      "company": "Playson",
+      "url": "https://jobicy.com/jobs/173293-senior-people-business-partner",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
     },
     {
-      "title": "Technical Program Manager - IP Backbone",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171967-technical-program-manager-ip-backbone-2",
+      "title": "English to Bulgarian Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/173203-english-to-bulgarian-review-lead-for-ui-marketing-product-content",
+      "source": "jobicy",
+      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",
+      "remoteHint": false
+    },
+    {
+      "title": "Regional Partner Manager, EMEA",
+      "company": "Semgrep",
+      "url": "https://jobicy.com/jobs/173179-regional-partner-manager-emea",
+      "source": "jobicy",
+      "location": "EMEA",
+      "remoteHint": false
+    },
+    {
+      "title": "Transformation Architect - Northern Europe",
+      "company": "Zscaler",
+      "url": "https://jobicy.com/jobs/173171-transformation-architect-northern-europe",
+      "source": "jobicy",
+      "location": "Denmark,  Netherlands,  Norway,  Sweden",
+      "remoteHint": false
+    },
+    {
+      "title": "Strategic Account Executive Auth0",
+      "company": "Okta",
+      "url": "https://jobicy.com/jobs/173146-strategic-account-executive-auth0",
+      "source": "jobicy",
+      "location": "Netherlands",
+      "remoteHint": false
+    },
+    {
+      "title": "German to Swiss French - Life Sciences Linguist",
+      "company": "Welo Global",
+      "url": "https://jobicy.com/jobs/173134-german-to-swiss-french-life-sciences-linguist",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior/Staff Software Engineer, Data Pipeline",
+      "company": "Bloomreach",
+      "url": "https://jobicy.com/jobs/173109-senior-staff-software-engineer-data-pipeline-2",
+      "source": "jobicy",
+      "location": "Europe",
+      "remoteHint": false
+    },
+    {
+      "title": "Senior Application Security Engineer",
+      "company": "RevenueCat",
+      "url": "https://jobicy.com/jobs/173103-senior-application-security-engineer",
+      "source": "jobicy",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "remoteHint": false
+    },
+    {
+      "title": "Staff Developer Relations Engineer",
+      "company": "Chainguard",
+      "url": "https://jobicy.com/jobs/173096-staff-developer-relations-engineer-2",
       "source": "jobicy",
       "location": "Europe,  USA",
       "remoteHint": false
     },
     {
-      "title": "Technical Program Manager, Data Centers",
+      "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
       "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171966-technical-program-manager-data-centers-3",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "System Engineer (Token Factory)",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2",
-      "source": "jobicy",
-      "location": "Europe,  USA",
-      "remoteHint": false
-    },
-    {
-      "title": "Software Engineer in Network Infrastructure",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171964-software-engineer-in-network-infrastructure-3",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Site Selection Manager, EMEA",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171963-site-selection-manager-emea",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Site Reliability Engineer in Network Infrastructure",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171914-site-reliability-engineer-in-network-infrastructure-3",
-      "source": "jobicy",
-      "location": "Europe",
-      "remoteHint": false
-    },
-    {
-      "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
-      "company": "Nebius",
-      "url": "https://jobicy.com/jobs/171913-site-reliability-engineer-gpu-cluster-qualification-performance",
+      "url": "https://jobicy.com/jobs/173095-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai-2",
       "source": "jobicy",
       "location": "Europe",
       "remoteHint": false
